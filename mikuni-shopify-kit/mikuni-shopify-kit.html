@@ -1,0 +1,337 @@
+<title>Mikuni Shopify Kit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Nunito+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: a working checklist, top to bottom in setup order; copyable blocks for every text you paste into Shopify or Printify. */
+:root{
+  --night:#1f2a5c; --gold:#f2b632; --linen:#fbfaf5; --olive:#5c7a3a; --pom:#c23b4b;
+  --bg:#fbfaf5; --surface:#ffffff; --fg:#1b1f33; --muted:#5a6078; --line:#dde1ee; --code:#f3f1e8; --eyebrow:#5c7a3a;
+  --display:"Fraunces",Georgia,serif; --body:"Nunito Sans",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#11152b;--surface:#1a2040;--fg:#eef0f8;--muted:#a6acc6;--line:#2c3460;--code:#141a36;--eyebrow:#f2b632;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#11152b;--surface:#1a2040;--fg:#eef0f8;--muted:#a6acc6;--line:#2c3460;--code:#141a36;--eyebrow:#f2b632;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--body)}
+.wrap{max-width:960px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.hero{background:var(--night);color:#fbfaf5;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.5rem);padding-bottom:2.5rem}
+.hero h1{font:800 clamp(2rem,5vw,3rem)/1.08 var(--display);margin:8px 0 12px;text-wrap:balance}
+.hero p{color:#c9cfe8;max-width:62ch;margin:0}
+.eyebrow{font:500 .74rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--eyebrow)}
+.hero .eyebrow{color:var(--gold)}
+section{padding-block:44px;border-top:1px solid var(--line)}
+h2{font:700 clamp(1.5rem,3vw,2rem)/1.2 var(--display);margin:6px 0 10px;text-wrap:balance}
+h3{font:700 1.15rem/1.3 var(--display);margin:0}
+p{margin:0 0 10px;max-width:68ch}
+.muted{color:var(--muted)}
+ol,ul{margin:0 0 10px;padding-left:20px;display:grid;gap:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:10px;align-content:start;min-width:0}
+.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.sw{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface)}
+.sw div{height:64px}
+.sw p{margin:0;padding:8px 12px;font-size:.88rem}
+.sw code{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:.92rem}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:500 .7rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+.copy{display:grid;gap:6px}
+.copy-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.copy-top b{font-size:.9rem}
+pre{margin:0;background:var(--code);border:1px solid var(--line);border-radius:10px;padding:12px;white-space:pre-wrap;word-break:break-word;font:500 .8rem/1.55 var(--mono);color:var(--fg)}
+button{font:700 .78rem var(--body);background:var(--night);color:#fbfaf5;border:0;border-radius:999px;padding:6px 14px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.prod{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;display:grid;gap:14px;margin-bottom:16px}
+.prod-head{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.price{font:500 .9rem var(--mono);font-variant-numeric:tabular-nums}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font:500 .7rem var(--mono);border:1px solid var(--line);border-radius:999px;padding:2px 9px;color:var(--muted)}
+.where{font-size:.92rem;color:var(--muted)}
+.where b{color:var(--fg)}
+.note{border-left:0;background:var(--code);border-radius:12px;padding:14px 16px;font-size:.94rem}
+footer{padding-block:32px;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+</style>
+
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">Mikuni · 御国 · Toys &amp; books</div>
+  <h1>Shopify setup kit</h1>
+  <p>Everything to turn the Mikuni store from Base44 into a Shopify store: which images go where, your theme colours and fonts, the home page layout, menus, and a ready listing plus design prompt for every product on Printify and the other apps.</p>
+</div></header>
+
+<main class="wrap">
+
+<section>
+  <div class="eyebrow">Step 1</div>
+  <h2>Images to upload</h2>
+  <p>These files are in the <b>mikuni-shopify-kit/images</b> folder I sent you. The banners already have their words built in, so leave the heading and text boxes empty in Shopify when you use them.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>File</th><th>Where it goes in Shopify</th></tr></thead>
+    <tbody>
+      <tr><td>mikuni-productions.png</td><td>Online Store → Themes → Customize → Header → Logo (width about 180px)</td></tr>
+      <tr><td>mikuni-mark.png</td><td>Theme settings → Logo → Favicon</td></tr>
+      <tr><td>shopify-hero-banner-2400x1200.png</td><td>Home page → Image banner → Image (desktop)</td></tr>
+      <tr><td>shopify-hero-mobile-1080x1350.png</td><td>Same Image banner → "Mobile image", if your theme offers it</td></tr>
+      <tr><td>collection-toys / books / printables (2400×800)</td><td>Products → Collections → each collection → Collection image</td></tr>
+      <tr><td>about-page-meaning-1600x900.png</td><td>Top of the About page (Online Store → Pages → About → insert image)</td></tr>
+      <tr><td>social-share-1200x628.png</td><td>Theme settings → Social media → Social sharing image</td></tr>
+      <tr><td>mikuni-app-icon.png</td><td>Profile picture on Instagram, TikTok, Facebook and YouTube</td></tr>
+      <tr><td>mikuni-network.png</td><td>YouTube banner and video end screens</td></tr>
+      <tr><td>mikuni-little-lights.png</td><td>Product photos for ages 3–8 items only</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted" style="margin-top:12px">The two photos from the Base44 store can't be downloaded from my side. Open the Base44 editor, right-click each photo (home page top, and the brand story) and choose "Save image". Use them as the "Image with text" picture on the Shopify home page.</p>
+</section>
+
+<section>
+  <div class="eyebrow">Step 2</div>
+  <h2>Theme, colours and fonts</h2>
+  <p>Use Shopify's free <b>Dawn</b> theme (Online Store → Themes). Then open <b>Customize → Theme settings</b>.</p>
+  <div class="swatches">
+    <div class="sw"><div style="background:#1f2a5c"></div><p>Night Sky<br><code>#1F2A5C</code></p></div>
+    <div class="sw"><div style="background:#f2b632"></div><p>Lamp Gold<br><code>#F2B632</code></p></div>
+    <div class="sw"><div style="background:#fbfaf5;border-bottom:1px solid var(--line)"></div><p>Linen<br><code>#FBFAF5</code></p></div>
+    <div class="sw"><div style="background:#5c7a3a"></div><p>Olive Branch<br><code>#5C7A3A</code></p></div>
+    <div class="sw"><div style="background:#c23b4b"></div><p>Pomegranate<br><code>#C23B4B</code></p></div>
+  </div>
+  <h3 style="margin-top:22px">Colour schemes (Theme settings → Colors)</h3>
+  <div class="tbl" style="margin-top:10px"><table>
+    <thead><tr><th>Scheme</th><th>Background</th><th>Text</th><th>Solid button</th><th>Button label</th><th>Outline button</th><th>Use for</th></tr></thead>
+    <tbody>
+      <tr><td>Scheme 1</td><td>#FBFAF5</td><td>#1F2A5C</td><td>#F2B632</td><td>#1F2A5C</td><td>#1F2A5C</td><td>Most of the store</td></tr>
+      <tr><td>Scheme 2</td><td>#1F2A5C</td><td>#FBFAF5</td><td>#F2B632</td><td>#1F2A5C</td><td>#FBFAF5</td><td>Header, footer, email signup</td></tr>
+      <tr><td>Scheme 3</td><td>#FFFFFF</td><td>#1F2A5C</td><td>#1F2A5C</td><td>#FBFAF5</td><td>#1F2A5C</td><td>Product cards, FAQ</td></tr>
+      <tr><td>Scheme 4</td><td>#F2B632</td><td>#1F2A5C</td><td>#1F2A5C</td><td>#FBFAF5</td><td>#1F2A5C</td><td>Announcement bar, sale banners</td></tr>
+    </tbody>
+  </table></div>
+  <div class="grid" style="margin-top:16px">
+    <div class="card"><h3>Fonts (Theme settings → Typography)</h3>
+      <ul><li><b>Headings:</b> Fraunces. If it isn't in Shopify's font list, use Lora.</li>
+      <li><b>Body:</b> Nunito Sans.</li>
+      <li>Heading scale 110%, body scale 100%.</li></ul></div>
+    <div class="card"><h3>Shapes</h3>
+      <ul><li>Buttons: corner radius 40 (pill).</li>
+      <li>Product cards and inputs: corner radius 14.</li>
+      <li>Shadows: off. Borders: 1px, opacity 10%.</li></ul></div>
+    <div class="card"><h3>Store settings</h3>
+      <ul><li>Currency: USD.</li>
+      <li>Settings → Shipping and delivery → add a <b>free shipping rate</b> for orders over $50.</li>
+      <li>Settings → Policies → create Refund (30 days), Privacy, Terms and Shipping policies.</li></ul></div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">Step 3</div>
+  <h2>Home page layout</h2>
+  <p>In Customize, add these sections in this order. The words below are the same as on the Base44 store.</p>
+  <ol>
+    <li><b>Announcement bar</b> (Scheme 4): "Free US delivery over $50 · Free colouring page when you join our letter"</li>
+    <li><b>Header</b> (Scheme 2) with the logo and the main menu.</li>
+    <li><b>Image banner</b>: the hero banner, button "Shop now" linking to /collections/all.</li>
+    <li><b>Featured collection</b>: "Start story time here", showing 4 products.</li>
+    <li><b>Multicolumn</b>, titled "How the watch-along works", 3 columns:
+      <ul><li>Press play: "Start any Bible cartoon together."</li>
+      <li>Play along: "Little hands hold the cards, the plush or the book as the story unfolds."</li>
+      <li>Talk together: "After the credits, ask the three questions on the card."</li></ul></li>
+    <li><b>Image with text</b>: a Base44 photo, heading "Mikuni (御国) means 'the Kingdom'", text: "As in 'Thy kingdom come' (Matthew 6:10). We make Bible watch-along books, toys and games for families who want story time to be time together." Button "Our story" → About page.</li>
+    <li><b>Collection list</b>: Toys &amp; games, Books, Printables.</li>
+    <li><b>Multicolumn</b> (trust row): Secure checkout · Tracked delivery · Easy 30-day returns · Free delivery over $50.</li>
+    <li><b>Email signup</b> (Scheme 2): "Get a free colouring page", text "Join the Mikuni letter for new stories, printables and first look at new toys."</li>
+    <li><b>Footer</b> (Scheme 2) with "Your word is a lamp to my feet. Psalm 119:105" in the text block.</li>
+  </ol>
+  <div class="grid" style="margin-top:10px">
+    <div class="card"><h3>Main menu</h3><p class="muted">Online Store → Navigation → Main menu</p>
+      <ul><li>Shop all</li><li>Toys &amp; games</li><li>Books</li><li>Printables</li><li>Shop by age (3–5, 6–8, 9–12, Teens &amp; adults)</li><li>About</li></ul></div>
+    <div class="card"><h3>Footer menu</h3>
+      <ul><li>FAQ</li><li>Shipping</li><li>Returns</li><li>Contact</li><li>Privacy</li><li>Terms</li></ul></div>
+    <div class="card"><h3>Collections</h3><p class="muted">Make the age collections "automated": product tag equals the tag below.</p>
+      <ul><li>Toys &amp; games · Books · Printables</li><li>Ages 3–5 → tag <code>age-3-5</code></li><li>Ages 6–8 → <code>age-6-8</code></li><li>Ages 9–12 → <code>age-9-12</code></li><li>Teens &amp; adults → <code>age-teen-adult</code></li></ul></div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">Step 4</div>
+  <h2>Character style for every design</h2>
+  <p>Paste this at the start of every image prompt below, so all products look like one family. Keep the AI image you like best for each character and reuse it as a reference image.</p>
+  <div class="copy"><div class="copy-top"><b>Mikuni style block</b><button type="button" data-copy="style">Copy</button></div>
+  <pre id="style">Mikuni house style: warm anime-style children's illustration, soft rounded shapes, gentle cel shading, expressive friendly eyes, characters with warm skin tones from many backgrounds, historically grounded Middle-Eastern clothing in simple fabrics, colour palette limited to night-sky indigo #1F2A5C, lamp gold #F2B632, linen cream #FBFAF5, olive green #5C7A3A, pomegranate red #C23B4B and clay brown #C9884A, small gold star dots in skies, clean line art, no text unless asked, no logos, family-friendly, faithful to the Bible story.</pre></div>
+  <p class="muted" style="margin-top:10px">If you use AI for the artwork, have an illustrator touch up the final characters before printing. Purely AI-made images may not be protected by copyright, and a human finish lets Mikuni own the designs.</p>
+</section>
+
+<section>
+  <div class="eyebrow">Step 5</div>
+  <h2>Products: listing, design prompt and where to make it</h2>
+  <p>Create each product in the app named, which then sends it to Shopify. Then paste the title and description in Shopify, add the tags, and put it in its collection. Keep every product as a <b>draft</b> until you have ordered a sample.</p>
+
+  <div class="prod">
+    <div class="prod-head"><h3>1. Watch-Along Card Deck: Noah's Ark</h3><span class="price">$14.99</span></div>
+    <div class="tags"><span class="tag">Toys &amp; games</span><span class="tag">age-3-5</span><span class="tag">age-6-8</span><span class="tag">card-deck</span></div>
+    <p class="where"><b>Make it with:</b> The Game Crafter or MakePlayingCards (custom 54-card decks with a tuck box). Upload 54 card fronts, 1 card back and the box art. Both ship one deck at a time.</p>
+    <div class="copy"><div class="copy-top"><b>Design prompt (card back and fronts)</b><button type="button" data-copy="p1a">Copy</button></div>
+    <pre id="p1a">[Mikuni style block] Card back: a clay oil lamp with a gold flame centred on a night-sky indigo background with tiny gold stars, rounded border, symmetrical, poker card size 2.5 x 3.5 inches, portrait.
+Card front series (one image each): Noah, Noah's wife, their three sons, a pair of lions, a pair of elephants, a pair of giraffes, two doves, the ark, the rainbow. Each character centred on a linen cream background with a soft indigo frame, full body, smiling, large space at the bottom for a caption.</pre></div>
+    <div class="copy"><div class="copy-top"><b>Shopify description</b><button type="button" data-copy="p1b">Copy</button></div>
+    <pre id="p1b">Play along while Noah's story plays. This 54-card deck turns Bible cartoon time into family time: find the animals, act out the scene, and answer three simple questions when the credits roll.
+
+• 54 illustrated cards in the Mikuni anime style
+• "Find it", "Act it out" and "Talk together" cards
+• Works with any Noah's Ark cartoon
+• For ages 3 and up, with an adult
+• Sturdy tuck box for the shelf or the car</pre></div>
+  </div>
+
+  <div class="prod">
+    <div class="prod-head"><h3>2. Noah's Ark Plush Playset</h3><span class="price">$39.99</span></div>
+    <div class="tags"><span class="tag">Toys &amp; games</span><span class="tag">age-3-5</span><span class="tag">plush</span></div>
+    <p class="where"><b>Make it with:</b> a dropshipping supplier through DSers or CJdropshipping (search "Noah's ark plush playset"). This isn't a print-on-demand item. Before listing it, ask the supplier for the toy safety test report (ASTM F963 / CPSIA for the US) and order one sample.</p>
+    <div class="copy"><div class="copy-top"><b>Product photo prompt (until your sample arrives)</b><button type="button" data-copy="p2a">Copy</button></div>
+    <pre id="p2a">Product photo of a soft plush Noah's ark toy with felt animal pairs (lions, elephants, giraffes), clay-brown ark with a pomegranate-red roof, on a linen-white surface, soft window light from the left, a child's hands placing a giraffe into the ark, night-sky indigo wall behind, clean e-commerce style, square 1:1. Label: concept image.</pre></div>
+    <div class="copy"><div class="copy-top"><b>Shopify description</b><button type="button" data-copy="p2b">Copy</button></div>
+    <pre id="p2b">Two by two, into the ark! A soft ark with six pairs of plush animals, made for little hands to load while the story plays.
+
+• Soft ark with a carry handle and a door that opens
+• 6 pairs of plush animals
+• Pairs with the Noah's Ark Watch-Along Card Deck
+• Ages 3 and up</pre></div>
+  </div>
+
+  <div class="prod">
+    <div class="prod-head"><h3>3. Noah's Ark Jigsaw Puzzle (252 pieces)</h3><span class="price">$24.99</span></div>
+    <div class="tags"><span class="tag">Toys &amp; games</span><span class="tag">age-6-8</span><span class="tag">age-9-12</span><span class="tag">puzzle</span></div>
+    <p class="where"><b>Make it with:</b> Printify → Catalog → search "Jigsaw puzzle" → choose a provider that ships from the US → upload the design at the size the editor shows.</p>
+    <div class="copy"><div class="copy-top"><b>Design prompt</b><button type="button" data-copy="p3a">Copy</button></div>
+    <pre id="p3a">[Mikuni style block] A wide busy scene for a 252-piece jigsaw puzzle: Noah's ark resting on calm water under a night-sky indigo sky turning to dawn, a rainbow over the ark, animal pairs walking down the ramp (lions, elephants, giraffes, zebras, rabbits, doves), Noah and his family waving, lots of small details to find, landscape 4:3, high detail, no text.</pre></div>
+    <div class="copy"><div class="copy-top"><b>Shopify description</b><button type="button" data-copy="p3b">Copy</button></div>
+    <pre id="p3b">A whole evening of Noah's story, one piece at a time. 252 pieces full of animals to spot, made for families to build together.
+
+• 252 pieces, about 14 x 11 inches finished
+• Printed to order for you
+• Ages 6 and up</pre></div>
+  </div>
+
+  <div class="prod">
+    <div class="prod-head"><h3>4. Exodus Escape: co-op board game (pre-order)</h3><span class="price">$34.99</span></div>
+    <div class="tags"><span class="tag">Toys &amp; games</span><span class="tag">age-9-12</span><span class="tag">age-teen-adult</span><span class="tag">pre-order</span></div>
+    <p class="where"><b>Make it with:</b> The Game Crafter (board, cards, tokens, box). Sell it as a pre-order with a pre-order app such as "Timesact" or "PreOrder Now" until your first test copy is approved.</p>
+    <div class="copy"><div class="copy-top"><b>Box art prompt</b><button type="button" data-copy="p4a">Copy</button></div>
+    <pre id="p4a">[Mikuni style block] Board game box cover: Moses raising his staff as the Red Sea parts into two tall walls of jordan-blue water, a family of Israelites walking the dry path, a pillar of fire glowing gold in the night-sky indigo sky, big empty space at the top for the title, square 1:1, dramatic but kind.</pre></div>
+    <div class="copy"><div class="copy-top"><b>Shopify description</b><button type="button" data-copy="p4b">Copy</button></div>
+    <pre id="p4b">Work together to lead God's people out of Egypt. Exodus Escape is a cooperative game: everyone wins or everyone tries again.
+
+• 2–6 players, about 30 minutes
+• Story mode that follows the Exodus episode
+• Ages 8 to adult
+• Pre-order: ships when our first print run is ready. We'll email you the date.</pre></div>
+  </div>
+
+  <div class="prod">
+    <div class="prod-head"><h3>5. Noah and the Great Big Boat: picture book</h3><span class="price">$14.99</span></div>
+    <div class="tags"><span class="tag">Books</span><span class="tag">age-3-5</span><span class="tag">age-6-8</span><span class="tag">book</span></div>
+    <p class="where"><b>Make it with:</b> Lulu Direct (Shopify app for print-on-demand books). Choose 8.5 × 8.5 inch square paperback, 32 pages, full colour. Upload the inside pages as one PDF and the cover as a second PDF using Lulu's cover template.</p>
+    <div class="copy"><div class="copy-top"><b>Illustration prompt (one per page)</b><button type="button" data-copy="p5a">Copy</button></div>
+    <pre id="p5a">[Mikuni style block] Square children's picture book illustration, page [number]: [scene, e.g. "Noah listening to God under a starry night sky", "the family building the ark", "animals arriving two by two", "rain falling on the ark", "the dove returning with an olive branch", "the rainbow promise"]. Leave the top third calm and simple for text. Same characters on every page.</pre></div>
+    <div class="copy"><div class="copy-top"><b>Shopify description</b><button type="button" data-copy="p5b">Copy</button></div>
+    <pre id="p5b">The story of Noah, told simply and beautifully for little listeners. Read it before the cartoon, or after the credits.
+
+• 32 full-colour pages, 8.5 x 8.5 inch paperback
+• Based on Genesis 6–9
+• Talk-together questions on the last page
+• Ages 3–8</pre></div>
+  </div>
+
+  <div class="prod">
+    <div class="prod-head"><h3>6. My Watch-Along Bible Journal</h3><span class="price">$19.99</span></div>
+    <div class="tags"><span class="tag">Books</span><span class="tag">age-9-12</span><span class="tag">age-teen-adult</span><span class="tag">journal</span></div>
+    <p class="where"><b>Make it with:</b> Printify → search "Hardcover journal" → upload the cover design.</p>
+    <div class="copy"><div class="copy-top"><b>Cover prompt</b><button type="button" data-copy="p6a">Copy</button></div>
+    <pre id="p6a">[Mikuni style block] Hardcover journal cover, portrait 5.75 x 8 inches: a clay oil lamp with a glowing gold flame on an open scroll, night-sky indigo background with gold star dots, calm and simple, wide empty band in the middle for the words "My Watch-Along Journal".</pre></div>
+    <div class="copy"><div class="copy-top"><b>Shopify description</b><button type="button" data-copy="p6b">Copy</button></div>
+    <pre id="p6b">A place to write down what you noticed, what surprised you and what you want to ask. Made for older kids, teens and grown-ups who watch along.
+
+• Hardcover, lined pages
+• Printed to order for you
+• Ages 9 to adult</pre></div>
+  </div>
+
+  <div class="prod">
+    <div class="prod-head"><h3>7. Bible Story Colouring Pack (digital download)</h3><span class="price">$6.99</span></div>
+    <div class="tags"><span class="tag">Printables</span><span class="tag">age-3-5</span><span class="tag">age-6-8</span><span class="tag">digital</span></div>
+    <p class="where"><b>Make it with:</b> Shopify's free "Digital Downloads" app. Upload one PDF of 20 US-letter pages. In Shopify, untick "This is a physical product".</p>
+    <div class="copy"><div class="copy-top"><b>Line-art prompt</b><button type="button" data-copy="p7a">Copy</button></div>
+    <pre id="p7a">Black-and-white colouring page line art for children, thick clean outlines, no shading, no grey, white background, US-letter portrait, anime-style friendly characters: [scene, e.g. "Noah's ark with animal pairs", "David with his sling and sheep", "baby Moses in a basket among reeds", "Jonah and the big fish", "the nativity with a bright star"].</pre></div>
+    <div class="copy"><div class="copy-top"><b>Shopify description</b><button type="button" data-copy="p7b">Copy</button></div>
+    <pre id="p7b">20 printable colouring pages from favourite Bible stories. Buy once, print as many times as you like for home, Sunday school or class.
+
+• 20 pages, US-letter PDF
+• Instant download after checkout
+• Ages 3–8</pre></div>
+  </div>
+
+  <div class="prod">
+    <div class="prod-head"><h3>8. "Little Light" kids T-shirt</h3><span class="price">$22.00</span></div>
+    <div class="tags"><span class="tag">Toys &amp; games</span><span class="tag">age-3-5</span><span class="tag">age-6-8</span><span class="tag">apparel</span></div>
+    <p class="where"><b>Make it with:</b> Printify → search "Youth tee" or "Toddler tee" → front print. Add Night Sky (navy) and white colour options.</p>
+    <div class="copy"><div class="copy-top"><b>Design prompt</b><button type="button" data-copy="p7c">Copy</button></div>
+    <pre id="p7c">[Mikuni style block] T-shirt front graphic on a transparent background: a cute smiling clay oil lamp character with a gold flame and rosy cheeks, small gold stars around it, the words "Little Light" in rounded gold lettering underneath, centred, simple, print-ready, 300 DPI.</pre></div>
+    <div class="copy"><div class="copy-top"><b>Shopify description</b><button type="button" data-copy="p8b">Copy</button></div>
+    <pre id="p8b">"You are the light of the world." (Matthew 5:14) A soft everyday tee for our littlest lights.
+
+• Soft cotton, printed to order for you
+• Toddler and youth sizes</pre></div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">Step 6</div>
+  <h2>Pages to paste in</h2>
+  <div class="copy"><div class="copy-top"><b>About page</b><button type="button" data-copy="about">Copy</button></div>
+  <pre id="about">Mikuni (御国) is Japanese for "the Kingdom", as in "Thy kingdom come" (Matthew 6:10).
+
+We make Bible watch-along books, toys and games for families who want story time to be time together. Press play on a Bible cartoon, put a card, a plush or a book in little hands, and talk together when the credits roll.
+
+Our books and toys come from trusted print-on-demand and dropshipping partners. We order samples of every product before we sell it, and we only sell toys that come with safety test reports.
+
+Questions? Email hello@example.com and a real person will reply.</pre></div>
+  <div class="copy" style="margin-top:12px"><div class="copy-top"><b>FAQ page</b><button type="button" data-copy="faq">Copy</button></div>
+  <pre id="faq">How long does delivery take?
+Most orders arrive in 5–10 working days with tracking. Pre-orders ship on the date shown on the product.
+
+Is delivery free?
+Yes, on US orders over $50.
+
+What ages are your products for?
+Each product shows an age range. Look for the Ages 3–5, 6–8, 9–12 and Teens & adults collections.
+
+Do I need a special cartoon?
+No. Our watch-along cards and books work with any Bible cartoon about the same story.
+
+Can I return something?
+Yes, within 30 days of delivery. Email hello@example.com with your order number.
+
+How do digital downloads work?
+You get a download link on the order page and by email right after checkout.</pre></div>
+</section>
+
+<section>
+  <div class="eyebrow">Before you open</div>
+  <h2>Checklist</h2>
+  <ul>
+    <li>Order one sample of every physical product and photograph it yourself.</li>
+    <li>Replace hello@example.com everywhere with your real email.</li>
+    <li>Keep toy safety reports from every toy supplier.</li>
+    <li>Add Shopify Payments or PayPal under Settings → Payments, then place one test order.</li>
+    <li>Set every product from Draft to Active only after its sample is approved.</li>
+  </ul>
+</section>
+</main>
+<footer><div class="wrap">Mikuni Shopify setup kit · prices are starting suggestions · check each supplier's current products, sizes and costs before listing.</div></footer>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var el=document.getElementById(b.dataset.copy),t=el.textContent;
+    var done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)};
+    try{navigator.clipboard.writeText(t).then(done,function(){sel(el)})}catch(e){sel(el)}
+  });
+});
+function sel(el){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r)}
+</script>
