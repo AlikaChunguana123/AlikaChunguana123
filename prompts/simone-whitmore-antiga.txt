@@ -10,7 +10,7 @@ SIMONE - historia Whitmore (antiga)
 
 --- Prompt de imagem ---
 Photorealistic character reference sheet for an AI influencer, high-end studio photography, 85mm lens, soft key light, natural skin texture with pores, realistic hair, real fabric.
-Character: SIMONE, an elegant Black woman, age 58, warm deep-brown skin with a soft golden undertone, oval face, high cheekbones, full lips with a muted rose-brown lipstick, warm dark-brown almond eyes with a knowing, slightly amused look, neatly shaped eyebrows, shoulder-length soft dark curls with a few silver strands at the temples, curls swept slightly to one side.
+Character: THE CHARACTER: an elegant Black woman, age 58, warm deep-brown skin with a soft golden undertone, oval face, high cheekbones, full lips with a muted rose-brown lipstick, warm dark-brown almond eyes with a knowing, slightly amused look, neatly shaped eyebrows, shoulder-length soft dark curls with a few silver strands at the temples, curls swept slightly to one side.
 Outfit: ivory silk blouse with a soft draped neckline and long sleeves, three-strand pearl necklace resting on the collarbone, small round gold stud earrings, slim gold wristwatch on the left wrist, thin gold ring on the right hand, cream tailored trousers, nude low-heel pumps.
 Prop: white porcelain teacup and saucer with a thin gold rim.
 Layout: full body front view, 3/4 view, side view, and back view in a row; underneath, four head-and-shoulders expressions: amused smirk, one eyebrow raised, gentle disappointed head shake with closed eyes, proud warm smile.
@@ -33,15 +33,15 @@ Plain warm cream background (#F4EBDD), even soft lighting, no text.
 
 --- Prompt de imagem ---
 Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores, realistic hair, believable fabric, warm old-money interiors, subtle film grain, colour graded like a high-end commercial, vertical 9:16.
-SUBJECT: Simone (elegant Black woman, 58, soft dark curls with silver at the temples, three-strand pearl necklace, ivory silk blouse, gold watch) sits upright in a tufted burgundy leather wingback chair with brass nail-head trim, legs crossed at the ankle. Her left hand holds a white gold-rimmed porcelain teacup on its saucer at chest height; her right index finger is raised as if about to tell a secret. Expression: amused knowing smirk, one eyebrow slightly raised, looking straight at the viewer.
+SUBJECT: An elegant woman (elegant Black woman, 58, soft dark curls with silver at the temples, three-strand pearl necklace, ivory silk blouse, gold watch) sits upright in a tufted burgundy leather wingback chair with brass nail-head trim, legs crossed at the ankle. Her left hand holds a white gold-rimmed porcelain teacup on its saucer at chest height; her right index finger is raised as if about to tell a secret. Expression: amused knowing smirk, one eyebrow slightly raised, looking straight at the viewer.
 SETTING: private wood-panelled library. Behind her, floor-to-ceiling dark walnut bookshelves with leather-bound books in burgundy, green and brown; a rolling brass library ladder on the left; a brass banker's desk lamp with green glass shade glowing on a small side table; a framed oil landscape painting in a gilded frame; a stone fireplace on the right edge with a warm orange fire; a Persian rug in deep red and navy on the floor; a small round side table with a silver teapot.
 LIGHTING: warm golden lamp and fire light from the right, soft shadows, cozy evening mood.
-CAMERA: medium shot, eye level, Simone centered in the lower two-thirds, empty space in the top third for hook text.
+CAMERA: medium shot, eye level, the woman centered in the lower two-thirds, empty space in the top third for hook text.
 COLORS: burgundy, walnut brown, antique gold, cream, touches of emerald.
 No text.
 
 --- Prompt de animação ---
-Simone raises her finger slightly and tilts her head with a small smirk, blinks naturally, fireplace light flickers softly, slow gentle camera push-in. Keep face and outfit identical, no morphing.
+the woman raises her finger slightly and tilts her head with a small smirk, blinks naturally, fireplace light flickers softly, slow gentle camera push-in. Keep face and outfit identical, no morphing.
 
 === Cena 2 The mansion on the hill ===
 
@@ -130,14 +130,14 @@ The tower of bills wobbles and a few papers slide off and float down, Charles ke
 
 --- Prompt de imagem ---
 Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores, realistic hair, believable fabric, warm old-money interiors, subtle film grain, colour graded like a high-end commercial, vertical 9:16.
-SUBJECT: close-up of Simone (58, soft dark curls with silver temples, three-strand pearl necklace, ivory silk blouse, small gold earrings) taking a slow sip from her white gold-rimmed porcelain teacup, the cup just below her nose, her eyes looking directly at the viewer over the rim with one eyebrow raised high, a subtle "I told you so" look.
+SUBJECT: close-up of An elegant woman (58, soft dark curls with silver temples, three-strand pearl necklace, ivory silk blouse, small gold earrings) taking a slow sip from her white gold-rimmed porcelain teacup, the cup just below her nose, her eyes looking directly at the viewer over the rim with one eyebrow raised high, a subtle "I told you so" look.
 SETTING: blurred background of the wood-panelled library: warm bookshelves and soft fireplace glow on the right.
 LIGHTING: warm golden key light from the right, soft rim light on her curls.
 CAMERA: close-up, chest up, eye level, slight shallow depth of field.
 No text.
 
 --- Prompt de animação ---
-Simone sips her tea slowly, eyebrow rises, she lowers the cup. Fire flickers. Keep face identical, no morphing.
+the woman sips her tea slowly, eyebrow rises, she lowers the cup. Fire flickers. Keep face identical, no morphing.
 
 === Cena 9 12 years later (−$40M → $0) ===
 
@@ -156,28 +156,28 @@ Movers carry furniture into the truck, dead leaves blow across the driveway, lig
 
 --- Prompt de imagem ---
 Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores, realistic hair, believable fabric, warm old-money interiors, subtle film grain, colour graded like a high-end commercial, vertical 9:16.
-SUBJECT: Simone (58, soft dark curls with silver temples, three-strand pearl necklace, ivory silk blouse, gold wristwatch) leans slightly forward in her tufted burgundy wingback chair, gently placing her gold-rimmed porcelain teacup onto its saucer on a small round marble side table. Calm, serious, wise expression, looking straight at the viewer, lips closed.
+SUBJECT: An elegant woman (58, soft dark curls with silver temples, three-strand pearl necklace, ivory silk blouse, gold wristwatch) leans slightly forward in her tufted burgundy wingback chair, gently placing her gold-rimmed porcelain teacup onto its saucer on a small round marble side table. Calm, serious, wise expression, looking straight at the viewer, lips closed.
 SETTING: the wood-panelled library, bookshelves behind, brass lamp glowing, fireplace on the right.
 LIGHTING: warm, slightly dimmer than scene 1, with stronger contrast to feel more serious.
 CAMERA: medium close-up, waist up, eye level.
 No text.
 
 --- Prompt de animação ---
-Simone places the teacup down gently, it clinks softly, she looks up at the viewer with a calm serious expression. No morphing.
+the woman places the teacup down gently, it clinks softly, she looks up at the viewer with a calm serious expression. No morphing.
 
 === Cena 11 Lesson + CTA ===
 
 --- Prompt de imagem ---
 Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores, realistic hair, believable fabric, warm old-money interiors, subtle film grain, colour graded like a high-end commercial, vertical 9:16.
-SUBJECT: Simone (58, soft dark curls with silver temples, three-strand pearl necklace, ivory silk blouse, small gold earrings, gold wristwatch) sits tall and elegant in her tufted burgundy leather wingback chair, raising her white gold-rimmed porcelain teacup toward the viewer in a graceful toast, warm proud confident smile, eyes slightly crinkled.
+SUBJECT: An elegant woman (58, soft dark curls with silver temples, three-strand pearl necklace, ivory silk blouse, small gold earrings, gold wristwatch) sits tall and elegant in her tufted burgundy leather wingback chair, raising her white gold-rimmed porcelain teacup toward the viewer in a graceful toast, warm proud confident smile, eyes slightly crinkled.
 SETTING: the wood-panelled library at its coziest: fireplace glowing brightly, brass lamp on, bookshelves, a vase of white roses on the side table.
 LIGHTING: warm golden light, soft glow around her like a spotlight.
-CAMERA: medium shot, eye level, Simone centered, empty space in the top third for "MISTAKE #1 of 5" text.
+CAMERA: medium shot, eye level, the woman centered, empty space in the top third for "MISTAKE #1 of 5" text.
 MOOD: confident, warm, wise, satisfying ending.
 No text.
 
 --- Prompt de animação ---
-Simone lifts the teacup in a small toast and smiles warmly, blinks, fire flickers, gentle camera push-in. Keep face identical, no morphing.
+the woman lifts the teacup in a small toast and smiles warmly, blinks, fire flickers, gentle camera push-in. Keep face identical, no morphing.
 
 ############################################################
 2B · SIMONE FALANDO LIP-SYNC, PARA CENAS 1, 8, 10, 11
@@ -186,22 +186,22 @@ Simone lifts the teacup in a small toast and smiles warmly, blinks, fire flicker
 === Cena 1 Hook ===
 
 --- Prompt de vídeo com fala ---
-Simone, an elegant Black woman in her late 50s with soft dark curls greying at the temples, pearl necklace and ivory silk blouse, sits in a burgundy wingback chair in a wood-panelled library, holding a porcelain teacup and raising one finger. She looks directly at the camera with an amused smirk and says, in a calm, warm, slightly amused mature female voice with a refined accent: "The Whitmores inherited forty million dollars... and still went broke." Natural lip-sync, small head tilt, fireplace flickering, slow camera push-in. Photorealistic, natural human motion, realistic lip-sync, subtle handheld cinematic camera. Keep the same face and outfit as the reference image. No music, no subtitles.
+the woman, an elegant Black woman in her late 50s with soft dark curls greying at the temples, pearl necklace and ivory silk blouse, sits in a burgundy wingback chair in a wood-panelled library, holding a porcelain teacup and raising one finger. She looks directly at the camera with an amused smirk and says, in a calm, warm, slightly amused mature female voice with a refined accent: "The Whitmores inherited forty million dollars... and still went broke." Natural lip-sync, small head tilt, fireplace flickering, slow camera push-in. Photorealistic, natural human motion, realistic lip-sync, subtle handheld cinematic camera. Keep the same face and outfit as the reference image. No music, no subtitles.
 
 === Cena 8 You see the problem ===
 
 --- Prompt de vídeo com fala ---
-Close-up of Simone, an elegant Black woman in her late 50s with soft dark curls greying at the temples, pearl necklace and ivory silk blouse, in a wood-panelled library. She lowers her porcelain teacup from her lips, raises one eyebrow and says to the camera, in a calm, warm, slightly amused mature female voice: "You see the problem, darling." Natural lip-sync, subtle knowing smile, fireplace glow. Photorealistic, natural human motion, realistic lip-sync, subtle handheld cinematic camera. Keep the same face and outfit as the reference image. No music, no subtitles.
+Close-up of the woman, an elegant Black woman in her late 50s with soft dark curls greying at the temples, pearl necklace and ivory silk blouse, in a wood-panelled library. She lowers her porcelain teacup from her lips, raises one eyebrow and says to the camera, in a calm, warm, slightly amused mature female voice: "You see the problem, darling." Natural lip-sync, subtle knowing smile, fireplace glow. Photorealistic, natural human motion, realistic lip-sync, subtle handheld cinematic camera. Keep the same face and outfit as the reference image. No music, no subtitles.
 
 === Cena 10 They bleed from a lifestyle ===
 
 --- Prompt de vídeo com fala ---
-Simone, an elegant Black woman in her late 50s with soft dark curls greying at the temples, pearl necklace and ivory silk blouse, sets her porcelain teacup down on its saucer, looks straight at the camera with a calm serious expression and says slowly, in a warm, wise mature female voice: "Fortunes rarely die from one big mistake. They bleed... from a lifestyle." Natural lip-sync, small pause before the last words, fireplace flickering. Photorealistic, natural human motion, realistic lip-sync, subtle handheld cinematic camera. Keep the same face and outfit as the reference image. No music, no subtitles.
+the woman, an elegant Black woman in her late 50s with soft dark curls greying at the temples, pearl necklace and ivory silk blouse, sets her porcelain teacup down on its saucer, looks straight at the camera with a calm serious expression and says slowly, in a warm, wise mature female voice: "Fortunes rarely die from one big mistake. They bleed... from a lifestyle." Natural lip-sync, small pause before the last words, fireplace flickering. Photorealistic, natural human motion, realistic lip-sync, subtle handheld cinematic camera. Keep the same face and outfit as the reference image. No music, no subtitles.
 
 === Cena 11 Lesson + CTA ===
 
 --- Prompt de vídeo com fala ---
-Simone, an elegant Black woman in her late 50s with soft dark curls greying at the temples, pearl necklace and ivory silk blouse, sits in her burgundy wingback chair in a cozy wood-panelled library. She raises her porcelain teacup toward the camera like a toast, smiles proudly and says, in a calm, warm, confident mature female voice: "Old money lives on what the money earns. Never on the money itself. That's mistake number one. Follow for number two." Natural lip-sync, warm smile at the end, gentle camera push-in. Photorealistic, natural human motion, realistic lip-sync, subtle handheld cinematic camera. Keep the same face and outfit as the reference image. No music, no subtitles.
+the woman, an elegant Black woman in her late 50s with soft dark curls greying at the temples, pearl necklace and ivory silk blouse, sits in her burgundy wingback chair in a cozy wood-panelled library. She raises her porcelain teacup toward the camera like a toast, smiles proudly and says, in a calm, warm, confident mature female voice: "Old money lives on what the money earns. Never on the money itself. That's mistake number one. Follow for number two." Natural lip-sync, warm smile at the end, gentle camera push-in. Photorealistic, natural human motion, realistic lip-sync, subtle handheld cinematic camera. Keep the same face and outfit as the reference image. No music, no subtitles.
 
 ############################################################
 2C · CHARLES FALANDO CENAS 3, 4, 5, 6, 7, 9
@@ -283,20 +283,20 @@ Mistake #1 of 5 that kill fortunes. Which one is next? 👇
 ############################################################
 
 --- Prompt de edição ---
-You are my video editor. I am uploading the clips for an animated Instagram Reel called "The Whitmores inherited $40M... and still went broke" (Mistake #1 of 5 that kill fortunes). The narrator is Simone, an elegant old-money "rich auntie". Use code (ffmpeg / Python) to edit the clips into ONE finished video file I can download. If I could not upload every clip, edit the ones I did upload and tell me which scenes are missing.
+You are my video editor. I am uploading the clips for an animated Instagram Reel called "The Whitmores inherited $40M... and still went broke" (Mistake #1 of 5 that kill fortunes). The narrator is the woman, an elegant old-money "rich auntie". Use code (ffmpeg / Python) to edit the clips into ONE finished video file I can download. If I could not upload every clip, edit the ones I did upload and tell me which scenes are missing.
 
 CLIP ORDER (file names roughly match the scene numbers):
-1. Simone in her library (hook)
+1. the woman in her library (hook)
 2. The mansion on the hill
 3. Charles with his feet on the desk
 4. The champagne party
 5. Charles on the yacht
 6. The accountant
 7. Charles buried in bills
-8. Simone sipping tea
+8. the woman sipping tea
 9. The ruined mansion, 12 years later
-10. Simone setting her teacup down
-11. Simone raising her teacup in a toast (ending)
+10. the woman setting her teacup down
+11. the woman raising her teacup in a toast (ending)
 
 FORMAT
 - Vertical 9:16, 1080x1920, 30 fps, MP4 (H.264 + AAC), total length about 35-50 seconds.
@@ -309,17 +309,17 @@ SUBTITLES
 - Each word group pops in with a quick scale-up animation.
 - Keywords in RED (#E5202B): WHITMORES, FORTY MILLION, DOLLARS, BROKE, OLD MONEY, MANSION, PARTY, YACHT, TWO MILLION, FIVE, PROBLEM, TWELVE YEARS, BLEED, LIFESTYLE, MISTAKE, EARNS, NEVER.
 - Match the subtitles to what is actually said in each clip. The script is:
-  Simone: "The Whitmores inherited forty million dollars... and still went broke."
-  Simone: "Old family. Old money. A mansion on the hill."
-  Simone: "When the old man died, his grandson Charles took over." Charles: "Grandpa's gone. Now the fun begins!"
-  Simone: "Charles loved a party. Every weekend." Charles: "Champagne for everyone! It's on the Whitmores!"
-  Simone: "New cars. A yacht. A villa in Monaco." Charles: "Life is too short for small boats!"
+  the woman: "The Whitmores inherited forty million dollars... and still went broke."
+  the woman: "Old family. Old money. A mansion on the hill."
+  the woman: "When the old man died, his grandson Charles took over." Charles: "Grandpa's gone. Now the fun begins!"
+  the woman: "Charles loved a party. Every weekend." Charles: "Champagne for everyone! It's on the Whitmores!"
+  the woman: "New cars. A yacht. A villa in Monaco." Charles: "Life is too short for small boats!"
   Accountant: "Mr. Whitmore, your money earns two million a year." Charles: "Wonderful. Then I'll spend five."
   Charles: "Sign here, sign there... money is for spending!"
-  Simone: "You see the problem, darling."
-  Simone: "Every year, three million came out of the principal. Twelve years later..." Charles: "Where did it all go?"
-  Simone: "Fortunes rarely die from one big mistake. They bleed... from a lifestyle."
-  Simone: "Old money lives on what the money earns. Never on the money itself. That's mistake number one. Follow for number two."
+  the woman: "You see the problem, darling."
+  the woman: "Every year, three million came out of the principal. Twelve years later..." Charles: "Where did it all go?"
+  the woman: "Fortunes rarely die from one big mistake. They bleed... from a lifestyle."
+  the woman: "Old money lives on what the money earns. Never on the money itself. That's mistake number one. Follow for number two."
 
 TEXT CARDS (big, bold, centered, pop-in animation)
 - 0-6s, at the top in a black box: "MISTAKE #1 THAT KILLS FORTUNES" (the "#1" in red).
@@ -332,7 +332,7 @@ TEXT CARDS (big, bold, centered, pop-in animation)
 MUSIC AND SOUND
 - Background music: soft, elegant piano (classy, old-money feel) for the opening and mansion, upbeat light jazz for the party / yacht / spending scenes, a tense ticking-clock feel for the money cards, then slow sad piano from the ruined mansion to the end. If you cannot use a music file, generate a simple piano track with code.
 - Duck the music under every voice (voice always clear, music about 10-15% volume).
-- Sound effects: whoosh on every transition, champagne pop on the party, cash-register "ding" on +$2M, low boom on -$5M and on $0, soft teacup clink when Simone sets the cup down.
+- Sound effects: whoosh on every transition, champagne pop on the party, cash-register "ding" on +$2M, low boom on -$5M and on $0, soft teacup clink when the woman sets the cup down.
 
 EFFECTS
 - Slow zoom-in (Ken Burns) on every shot.
