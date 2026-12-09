@@ -18,55 +18,64 @@ Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallo
 --- Prompt de animação (narração por cima) ---
 2 AM, dark empty office: close-up of a woman's trembling hands typing a resignation letter, the cursor blinking, her finger hovering over the send key.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 2 Hook ===
+=== Cena 2 Humilhada ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. A tired woman in her 30s at an office desk late at night, piles of papers, head in her hands, laptop glowing, everyone else gone. Medium shot, cold blue light.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Flashback: in a glass meeting room, a boss shouts and slams papers on the table in front of the woman while colleagues watch through the glass.
 
 --- Prompt de animação (narração por cima) ---
-A tired woman in her 30s at an office desk late at night, piles of papers, head in her hands, laptop glowing, everyone else gone. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Flashback: in a glass meeting room, a boss shouts and slams papers on the table in front of the woman while colleagues watch through the glass.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 3 Ele chega ===
+=== Cena 3 Um clique ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) quietly pulls up a chair next to the tired woman at her office desk, the warm light around him softening the cold office. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Back in the dark office: a tear falls onto the keyboard, her finger one centimetre above the enter key.
 
 --- Prompt de animação (narração por cima) ---
-Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) quietly pulls up a chair next to the tired woman at her office desk, the warm light around him softening the cold office. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Back in the dark office: a tear falls onto the keyboard, her finger one centimetre above the enter key.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 4 A conversa ===
+=== Cena 4 Alguém chega ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) sits beside the woman, looking at her with compassion, one hand gently on the desk. Medium close-up.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) quietly pulls up a chair next to her; warm light softens the cold office; she looks up, surprised.
+
+--- Prompt de animação (narração por cima) ---
+Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) quietly pulls up a chair next to her; warm light softens the cold office; she looks up, surprised.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+
+=== Cena 5 A conversa ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) sits beside her, looking at her with compassion, one hand resting on the desk. Medium close-up.
 
 --- Prompt de vídeo com fala ---
-Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) sits beside the woman, looking at her with compassion, one hand gently on the desk. He/she looks at the camera and says in a calm, gentle, warm male voice, speaking Brazilian Portuguese: "Você não precisa carregar tudo sozinha." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) sits beside her, looking at her with compassion, one hand resting on the desk. He/she looks at the camera and says in a calm, gentle, warm male voice, speaking Brazilian Portuguese: "Não decida sua vida no meio da dor. Descanse esta noite." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
-=== Cena 5 O versículo ===
-
---- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. The woman looks up, tears in her eyes but a small relieved smile, warm golden light filling the office. Close-up.
-
---- Prompt de animação (narração por cima) ---
-The woman looks up, tears in her eyes but a small relieved smile, warm golden light filling the office. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
-
-=== Cena 6 Final ===
+=== Cena 6 O versículo ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Wide shot of the office at night, the woman and Jesus sitting together by the window with the city lights outside, calm and peaceful.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. She slowly closes the laptop, breathes out, and a small relieved smile appears; golden light fills the office.
 
 --- Prompt de animação (narração por cima) ---
-Wide shot of the office at night, the woman and Jesus sitting together by the window with the city lights outside, calm and peaceful.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+She slowly closes the laptop, breathes out, and a small relieved smile appears; golden light fills the office.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+
+=== Cena 7 Parte 2 ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Morning: the woman walks back into the office, head high and calm, as the boss turns to look at her.
+
+--- Prompt de animação (narração por cima) ---
+Morning: the woman walks back into the office, head high and calm, as the boss turns to look at her.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
 === Extras ===
 
 --- Narração completa ---
 Ela ia pedir demissão às duas da manhã.
-Ela era a última no escritório. De novo.
+Naquele dia, o chefe tinha humilhado ela na frente de todo mundo.
+Faltava só um clique.
 Até que alguém puxou uma cadeira ao lado dela.
-Você não precisa carregar tudo sozinha.
+Não decida sua vida no meio da dor. Descanse esta noite.
 Vinde a mim, todos os que estais cansados e sobrecarregados, e eu vos aliviarei.
-Se hoje você está cansado, lembra: Ele vê você. Pegue o devocional grátis na bio.
+Ela não enviou a carta. E na manhã seguinte, tudo mudou. Siga para a parte 2.
 
 --- Prompt de edição ---
 You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @jesusentrenos.cinema. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
@@ -84,22 +93,23 @@ EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on th
 Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
 
 SCRIPT:
-Hook: "E se Jesus aparecesse no seu escritório hoje?"
+Hook: "Ela ia pedir demissão às 2 da manhã."
 Scene 1: "Ela ia pedir demissão às duas da manhã."  [card: 2H DA MANHÃ]
-Scene 2: "Ela era a última no escritório. De novo."
-Scene 3: "Até que alguém puxou uma cadeira ao lado dela."
-Scene 4: "Você não precisa carregar tudo sozinha."
-Scene 5: "Vinde a mim, todos os que estais cansados e sobrecarregados, e eu vos aliviarei."  [card: MATEUS 11:28]
-Scene 6: "Se hoje você está cansado, lembra: Ele vê você. Pegue o devocional grátis na bio."  [card: DEVOCIONAL GRÁTIS NA BIO]
+Scene 2: "Naquele dia, o chefe tinha humilhado ela na frente de todo mundo."  [card: HUMILHADA]
+Scene 3: "Faltava só um clique."  [card: 1 CLIQUE]
+Scene 4: "Até que alguém puxou uma cadeira ao lado dela."
+Scene 5: "Não decida sua vida no meio da dor. Descanse esta noite."
+Scene 6: "Vinde a mim, todos os que estais cansados e sobrecarregados, e eu vos aliviarei."  [card: MATEUS 11:28]
+Scene 7: "Ela não enviou a carta. E na manhã seguinte, tudo mudou. Siga para a parte 2."  [card: PARTE 2]
 
 --- Legenda do post ---
-E se Jesus aparecesse no seu escritório hoje?
+Ela ia pedir demissão às 2 da manhã.
 
 #jesus #fe #devocional #animacao #palavradedeus
 
 === Vídeo 2 · Jesus no ônibus lotado ===
 
-=== Cena 1 Cena 0 · Mais uma vez ===
+=== Cena 1 Cena 0 · Último aviso ===
 
 --- Prompt de imagem ---
 Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Close-up of a phone screen with a missed call from the boss, a bus stuck in heavy traffic outside the window, a young man's leg bouncing nervously.
@@ -107,55 +117,64 @@ Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallo
 --- Prompt de animação (narração por cima) ---
 Close-up of a phone screen with a missed call from the boss, a bus stuck in heavy traffic outside the window, a young man's leg bouncing nervously.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 2 Hook ===
+=== Cena 2 Ele explodiu ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. A crowded city bus at rush hour, a young man in his 20s with a backpack standing squeezed, checking his phone anxiously, sweating. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. On the crowded bus, the young man kicks the seat in front of him and shouts; passengers turn and stare; an older woman flinches.
 
 --- Prompt de animação (narração por cima) ---
-A crowded city bus at rush hour, a young man in his 20s with a backpack standing squeezed, checking his phone anxiously, sweating. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+On the crowded bus, the young man kicks the seat in front of him and shouts; passengers turn and stare; an older woman flinches.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 3 O lugar ===
+=== Cena 3 Silêncio ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) stands up from his seat on the crowded bus and gently offers it to the anxious young man. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. The whole bus goes silent; the young man stands there breathing hard, ashamed, everyone looking at him.
 
 --- Prompt de animação (narração por cima) ---
-Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) stands up from his seat on the crowded bus and gently offers it to the anxious young man. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+The whole bus goes silent; the young man stands there breathing hard, ashamed, everyone looking at him.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 4 A conversa ===
+=== Cena 4 O lugar ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) holds the bus handrail, smiling calmly at the young man now seated. Medium close-up.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) calmly stands up from his seat and offers it to the young man.
+
+--- Prompt de animação (narração por cima) ---
+Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) calmly stands up from his seat and offers it to the young man.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+
+=== Cena 5 A conversa ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) holds the bus handrail, looking calmly at the young man now seated. Medium close-up.
 
 --- Prompt de vídeo com fala ---
-Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) holds the bus handrail, smiling calmly at the young man now seated. He/she looks at the camera and says in a calm, gentle, warm male voice, speaking Brazilian Portuguese: "Respira. O dia de hoje não depende só de você." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) holds the bus handrail, looking calmly at the young man now seated. He/she looks at the camera and says in a calm, gentle, warm male voice, speaking Brazilian Portuguese: "Respira. A sua ansiedade não vai fazer o ônibus andar mais rápido." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
-=== Cena 5 O versículo ===
-
---- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. The young man puts his phone away, closes his eyes and breathes, sunlight coming through the bus window onto his face. Close-up.
-
---- Prompt de animação (narração por cima) ---
-The young man puts his phone away, closes his eyes and breathes, sunlight coming through the bus window onto his face. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
-
-=== Cena 6 Final ===
+=== Cena 6 O versículo ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. The bus drives through the morning city, golden light; inside, the young man smiles while Jesus looks out of the window. Wide shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. The young man closes his eyes and breathes; sunlight comes through the window onto his face.
 
 --- Prompt de animação (narração por cima) ---
-The bus drives through the morning city, golden light; inside, the young man smiles while Jesus looks out of the window. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+The young man closes his eyes and breathes; sunlight comes through the window onto his face.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+
+=== Cena 7 E agora? ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. The young man arrives late at the office; the boss is waiting at the door with arms crossed. Freeze frame.
+
+--- Prompt de animação (narração por cima) ---
+The young man arrives late at the office; the boss is waiting at the door with arms crossed. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
 === Extras ===
 
 --- Narração completa ---
-Se chegasse atrasado mais uma vez, perdia o emprego.
-Atrasado. Ansioso. Mais um dia assim.
-Até que um desconhecido ofereceu o lugar dele.
-Respira. O dia de hoje não depende só de você.
+Mais um atraso e ele perdia o emprego.
+E ele explodiu. Na frente de todo mundo.
+O ônibus inteiro ficou em silêncio.
+Um desconhecido se levantou e ofereceu o lugar dele.
+Respira. A sua ansiedade não vai fazer o ônibus andar mais rápido.
 Não andeis ansiosos de coisa alguma; em tudo, pela oração, apresentai a Deus os vossos pedidos.
-Entrega a sua ansiedade hoje. Siga para mais histórias.
+Ele chegou atrasado. E o chefe estava na porta. Parte 2 amanhã.
 
 --- Prompt de edição ---
 You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @jesusentrenos.cinema. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
@@ -173,22 +192,23 @@ EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on th
 Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
 
 SCRIPT:
-Hook: "E se Jesus estivesse no seu ônibus hoje?"
-Scene 1: "Se chegasse atrasado mais uma vez, perdia o emprego."  [card: MAIS UMA VEZ…]
-Scene 2: "Atrasado. Ansioso. Mais um dia assim."
-Scene 3: "Até que um desconhecido ofereceu o lugar dele."
-Scene 4: "Respira. O dia de hoje não depende só de você."
-Scene 5: "Não andeis ansiosos de coisa alguma; em tudo, pela oração, apresentai a Deus os vossos pedidos."  [card: FILIPENSES 4:6]
-Scene 6: "Entrega a sua ansiedade hoje. Siga para mais histórias."
+Hook: "Mais um atraso e ele perdia o emprego."
+Scene 1: "Mais um atraso e ele perdia o emprego."  [card: ÚLTIMO AVISO]
+Scene 2: "E ele explodiu. Na frente de todo mundo."  [card: ELE EXPLODIU]
+Scene 3: "O ônibus inteiro ficou em silêncio."
+Scene 4: "Um desconhecido se levantou e ofereceu o lugar dele."
+Scene 5: "Respira. A sua ansiedade não vai fazer o ônibus andar mais rápido."
+Scene 6: "Não andeis ansiosos de coisa alguma; em tudo, pela oração, apresentai a Deus os vossos pedidos."  [card: FILIPENSES 4:6]
+Scene 7: "Ele chegou atrasado. E o chefe estava na porta. Parte 2 amanhã."  [card: E AGORA?]
 
 --- Legenda do post ---
-E se Jesus estivesse no seu ônibus hoje?
+Mais um atraso e ele perdia o emprego.
 
 #jesus #fe #devocional #animacao #palavradedeus
 
 === Vídeo 3 · Jesus na cozinha do restaurante ===
 
-=== Cena 1 Cena 0 · O prato ===
+=== Cena 1 Cena 0 · Os pratos ===
 
 --- Prompt de imagem ---
 Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Slow motion: a stack of plates shatters on a restaurant kitchen floor, the chef turns around red-faced and furious, every cook freezes.
@@ -196,54 +216,63 @@ Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallo
 --- Prompt de animação (narração por cima) ---
 Slow motion: a stack of plates shatters on a restaurant kitchen floor, the chef turns around red-faced and furious, every cook freezes.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 2 Hook ===
+=== Cena 2 Na frente de todos ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. A busy restaurant kitchen at dinner rush: an angry chef in his 40s shouting, cooks rushing, steam and pans everywhere. Medium-wide shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. The chef shouts in the face of a young cook in his twenties who is trembling next to the broken plates; the whole kitchen watches.
 
 --- Prompt de animação (narração por cima) ---
-A busy restaurant kitchen at dinner rush: an angry chef in his 40s shouting, cooks rushing, steam and pans everywhere. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+The chef shouts in the face of a young cook in his twenties who is trembling next to the broken plates; the whole kitchen watches.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 3 O ajudante ===
+=== Cena 3 Demitido ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) wearing a simple apron over his robe quietly washes a huge pile of dishes at the sink, smiling, while chaos goes on around him. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. The chef points at the back door; the young cook takes off his apron with shaking hands.
 
 --- Prompt de animação (narração por cima) ---
-Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) wearing a simple apron over his robe quietly washes a huge pile of dishes at the sink, smiling, while chaos goes on around him. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+The chef points at the back door; the young cook takes off his apron with shaking hands.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 4 O chefe ===
+=== Cena 4 Os cacos ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Late at night in the empty kitchen, the exhausted chef sits on a crate with his head down; Jesus brings him a plate of food. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals), wearing a simple apron, steps between them, kneels down and starts picking up the broken plates with his hands.
 
 --- Prompt de animação (narração por cima) ---
-Late at night in the empty kitchen, the exhausted chef sits on a crate with his head down; Jesus brings him a plate of food. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals), wearing a simple apron, steps between them, kneels down and starts picking up the broken plates with his hands.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 5 A conversa ===
+=== Cena 5 Silêncio ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) sits next to the chef on a crate, kind smile, speaking softly. Medium close-up.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. The whole kitchen goes silent; the chef stares, confused; steam rises from the pots.
+
+--- Prompt de animação (narração por cima) ---
+The whole kitchen goes silent; the chef stares, confused; steam rises from the pots.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+
+=== Cena 6 A conversa ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) looks up at the chef from the floor with a calm, kind face. Medium close-up.
 
 --- Prompt de vídeo com fala ---
-Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) sits next to the chef on a crate, kind smile, speaking softly. He/she looks at the camera and says in a calm, gentle, warm male voice, speaking Brazilian Portuguese: "Quem serve não é menor. Eu vim para servir." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+Jesus (a man in his early 30s with shoulder-length wavy brown hair, a full beard, kind warm brown eyes, gentle smile, wearing a simple cream linen robe with a light woven shawl, leather sandals) looks up at the chef from the floor with a calm, kind face. He/she looks at the camera and says in a calm, gentle, warm male voice, speaking Brazilian Portuguese: "Quem lidera, serve primeiro." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
-=== Cena 6 O versículo ===
+=== Cena 7 O versículo ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. The chef, surprised and touched, smiles for the first time, warm light in the kitchen. Close-up.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Gentle cinematic realism like a faith-based feature film: warm golden light, soft haze, real modern locations. The chef slowly kneels down and helps pick up the pieces; the young cook puts his apron back on; warm light.
 
 --- Prompt de animação (narração por cima) ---
-The chef, surprised and touched, smiles for the first time, warm light in the kitchen. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+The chef slowly kneels down and helps pick up the pieces; the young cook puts his apron back on; warm light.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
 === Extras ===
 
 --- Narração completa ---
 Naquela noite, alguém ia ser demitido.
-Na cozinha, ninguém aguentava mais os gritos do chefe.
-O ajudante novo só fazia uma coisa: servir. Sem reclamar.
-No fim da noite, foi ele quem levou um prato de comida para o chefe.
-Quem serve não é menor. Eu vim para servir.
+O chefe gritou com o cozinheiro novo na frente de toda a cozinha.
+'Você está demitido.'
+Mas o ajudante de avental se ajoelhou e começou a juntar os cacos.
+A cozinha inteira parou.
+Quem lidera, serve primeiro.
 Pois o próprio Filho do Homem não veio para ser servido, mas para servir.
 
 --- Prompt de edição ---
@@ -262,15 +291,16 @@ EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on th
 Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
 
 SCRIPT:
-Hook: "E se Jesus trabalhasse na cozinha de um restaurante?"
+Hook: "Naquela noite, alguém ia ser demitido."
 Scene 1: "Naquela noite, alguém ia ser demitido."  [card: QUEM VAI SER DEMITIDO?]
-Scene 2: "Na cozinha, ninguém aguentava mais os gritos do chefe."
-Scene 3: "O ajudante novo só fazia uma coisa: servir. Sem reclamar."
-Scene 4: "No fim da noite, foi ele quem levou um prato de comida para o chefe."
-Scene 5: "Quem serve não é menor. Eu vim para servir."
-Scene 6: "Pois o próprio Filho do Homem não veio para ser servido, mas para servir."  [card: MARCOS 10:45]
+Scene 2: "O chefe gritou com o cozinheiro novo na frente de toda a cozinha."  [card: NA FRENTE DE TODOS]
+Scene 3: "'Você está demitido.'"  [card: DEMITIDO]
+Scene 4: "Mas o ajudante de avental se ajoelhou e começou a juntar os cacos."
+Scene 5: "A cozinha inteira parou."  [card: SILÊNCIO]
+Scene 6: "Quem lidera, serve primeiro."
+Scene 7: "Pois o próprio Filho do Homem não veio para ser servido, mas para servir."  [card: MARCOS 10:45]
 
 --- Legenda do post ---
-E se Jesus trabalhasse na cozinha de um restaurante?
+Naquela noite, alguém ia ser demitido.
 
 #jesus #fe #devocional #animacao #palavradedeus

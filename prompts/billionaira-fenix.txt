@@ -8,65 +8,65 @@ Photorealistic character reference sheet for an AI influencer, high-end studio p
 --- Prompt negativo ---
 cartoon, illustration, anime, 3D render, CGI look, plastic skin, airbrushed skin, doll-like face, waxy, oversaturated, text, letters, watermark, logo, blurry, extra fingers, deformed hands, distorted face, extra limbs, cropped head, low quality
 
-=== Vídeo 1 · Do zero, sem mostrar a cara ===
+=== Vídeo 1 · A minha família descobriu tudo ===
 
-=== Cena 1 Cena 0 · Ninguém sabe ===
+=== Cena 1 Cena 0 · Ela viu tudo ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Dark bedroom at night, only a phone screen lighting the scene: Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) lies awake, phone buzzing with notifications, and slowly covers half of her face with her hand, a secret smile.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Family dinner at night, warm light: a phone lying face down on the table vibrates; a woman in her 30s picks it up, the screen lights her face, her eyes go wide; across the table Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) freezes.
 
 --- Prompt de animação (narração por cima) ---
-Dark bedroom at night, only a phone screen lighting the scene: Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) lies awake, phone buzzing with notifications, and slowly covers half of her face with her hand, a secret smile.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Family dinner at night, warm light: a phone lying face down on the table vibrates; a woman in her 30s picks it up, the screen lights her face, her eyes go wide; across the table Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) freezes.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 2 Hook ===
+=== Cena 2 Ninguém sabia ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) sits at a sleek glass desk in a high-rise apartment at sunset, city skyline behind her, laptop open, looking at the viewer with a confident smile. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) sits at the family dinner table, fork frozen mid-air, every family member staring at her in silence. Medium shot.
 
 --- Prompt de vídeo com fala ---
-Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) sits at a sleek glass desk in a high-rise apartment at sunset, city skyline behind her, laptop open, looking at the viewer with a confident smile. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Comecei esta página do zero. Sem mostrar a cara. E vou mostrar-te tudo." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) sits at the family dinner table, fork frozen mid-air, every family member staring at her in silence. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Ninguém sabia que eu tinha uma página anónima. Até àquela noite." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
-=== Cena 3 O medo ===
+=== Cena 3 A pergunta ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. A young woman in her 30s in a cozy bedroom at night, hiding her face behind her phone, nervous, looking at an empty social media profile on the screen (no readable text). Medium shot, soft blue light.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. The sister turns the phone toward the table (screen not readable); an older mother in her 70s gasps and puts down her glass. Medium close-up.
 
 --- Prompt de animação (narração por cima) ---
-A young woman in her 30s in a cozy bedroom at night, hiding her face behind her phone, nervous, looking at an empty social media profile on the screen (no readable text). Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+The sister turns the phone toward the table (screen not readable); an older mother in her 70s gasps and puts down her glass. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 4 A solução ===
-
---- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) holds up a tablet showing a colourful grid of elegant faceless posts (quotes, hands, coffee, city views, no readable text), smiling. Medium close-up.
-
---- Prompt de vídeo com fala ---
-Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) holds up a tablet showing a colourful grid of elegant faceless posts (quotes, hands, coffee, city views, no readable text), smiling. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Uma página anónima resolve isso. Tu crias o conteúdo, a página dá a cara." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
-=== Cena 5 Os números ===
+=== Cena 4 O segredo ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) points at a large wall screen in her office showing a simple growing bar chart with no readable numbers, determined expression. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Flashback at night: Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) alone in her apartment filming only her hands holding a coffee cup next to a laptop, face hidden, city lights outside.
 
---- Prompt de vídeo com fala ---
-Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) points at a large wall screen in her office showing a simple growing bar chart with no readable numbers, determined expression. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Hoje tenho [X] seguidores. Vou mostrar os números reais, mesmo quando forem pequenos." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+--- Prompt de animação (narração por cima) ---
+Flashback at night: Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) alone in her apartment filming only her hands holding a coffee cup next to a laptop, face hidden, city lights outside.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 6 Lição ===
+=== Cena 5 A reviravolta ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) closes her laptop and stands by the window at sunset, turning to the viewer with a warm smile. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Back at the dinner table: the mother slowly takes the phone, starts scrolling, and a proud smile spreads across her face; Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) holds her breath.
+
+--- Prompt de animação (narração por cima) ---
+Back at the dinner table: the mother slowly takes the phone, starts scrolling, and a proud smile spreads across her face; Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) holds her breath.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+
+=== Cena 6 Parte 2 ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) by the window at sunset, emotional but smiling, looking straight at the viewer. Medium close-up.
 
 --- Prompt de vídeo com fala ---
-Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) closes her laptop and stands by the window at sunset, turning to the viewer with a warm smile. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Segue para veres esta página a crescer, dia a dia." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) by the window at sunset, emotional but smiling, looking straight at the viewer. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Segue para a parte 2. Amanhã conto-te o que ela disse." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
 === Extras ===
 
 --- Narração completa ---
-Ninguém da minha família sabe que esta página é minha.
-Comecei esta página do zero. Sem mostrar a cara. E vou mostrar-te tudo.
-Muitas mulheres não começam porque têm vergonha de aparecer.
-Uma página anónima resolve isso. Tu crias o conteúdo, a página dá a cara.
-Hoje tenho [X] seguidores. Vou mostrar os números reais, mesmo quando forem pequenos.
-Segue para veres esta página a crescer, dia a dia.
+A minha irmã pegou no meu telemóvel ao jantar. E viu tudo.
+Ninguém sabia que eu tinha uma página anónima. Até àquela noite.
+A minha mãe olhou para mim e perguntou: 'Tu és a mulher sem cara?'
+Comecei esta página do zero, sem mostrar a cara, porque tinha medo do que iam pensar.
+Mas o que a minha mãe disse a seguir… eu não estava à espera.
+Segue para a parte 2. Amanhã conto-te o que ela disse.
 
 --- Prompt de edição ---
 You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @billionaira.fenix. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
@@ -84,78 +84,78 @@ EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on th
 Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
 
 SCRIPT:
-Hook: "Comecei uma página do zero. Sem mostrar a cara."
-Scene 1: "Ninguém da minha família sabe que esta página é minha."  [card: NINGUÉM SABE]
-Scene 2: "Comecei esta página do zero. Sem mostrar a cara. E vou mostrar-te tudo."  [card: DIA 1]
-Scene 3: "Muitas mulheres não começam porque têm vergonha de aparecer."
-Scene 4: "Uma página anónima resolve isso. Tu crias o conteúdo, a página dá a cara."
-Scene 5: "Hoje tenho [X] seguidores. Vou mostrar os números reais, mesmo quando forem pequenos."  [card: [X] SEGUIDORES]
-Scene 6: "Segue para veres esta página a crescer, dia a dia."  [card: SEGUE O DIA 2]
+Hook: "A minha irmã pegou no meu telemóvel ao jantar. E viu tudo."
+Scene 1: "A minha irmã pegou no meu telemóvel ao jantar. E viu tudo."  [card: ELA VIU TUDO]
+Scene 2: "Ninguém sabia que eu tinha uma página anónima. Até àquela noite."  [card: NINGUÉM SABIA]
+Scene 3: "A minha mãe olhou para mim e perguntou: 'Tu és a mulher sem cara?'"  [card: A MULHER SEM CARA?]
+Scene 4: "Comecei esta página do zero, sem mostrar a cara, porque tinha medo do que iam pensar."
+Scene 5: "Mas o que a minha mãe disse a seguir… eu não estava à espera."  [card: O QUE ELA DISSE…]
+Scene 6: "Segue para a parte 2. Amanhã conto-te o que ela disse."  [card: PARTE 2 AMANHÃ]
 
 --- Legenda do post ---
-Comecei uma página do zero. Sem mostrar a cara.
+A minha irmã pegou no meu telemóvel ao jantar. E viu tudo.
 
 #paginaanonima #marketingdigital #mulheresempreendedoras #instagramtips #crescernoinstagram
 
-=== Vídeo 2 · 3 erros da primeira semana ===
+=== Vídeo 2 · Roubaram-me a conta às 3h ===
 
-=== Cena 1 Cena 0 · Zero ===
+=== Cena 1 Cena 0 · 3h da manhã ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Close-up: Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) stares at a laptop screen showing a completely flat line chart, the light of the screen on her face, she exhales and closes the laptop hard.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Dark bedroom at 3 AM: a phone screen glows red with a warning (no readable text), lighting Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch)'s face as she sits up in bed in panic.
 
 --- Prompt de animação (narração por cima) ---
-Close-up: Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) stares at a laptop screen showing a completely flat line chart, the light of the screen on her face, she exhales and closes the laptop hard.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Dark bedroom at 3 AM: a phone screen glows red with a warning (no readable text), lighting Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch)'s face as she sits up in bed in panic.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 2 Hook ===
-
---- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) sits on a cream sofa holding up three fingers, raised eyebrow, half smile. Medium shot, warm apartment.
-
---- Prompt de vídeo com fala ---
-Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) sits on a cream sofa holding up three fingers, raised eyebrow, half smile. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Três erros que cometi na primeira semana da minha página." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
-=== Cena 3 Erro 1 ===
+=== Cena 2 A conta já não era minha ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) at her desk surrounded by dozens of open browser tabs and sticky notes about different topics (food, travel, cars, fitness, makeup) covering her desk and monitor, overwhelmed expression. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) pacing in her dark apartment, laptop open on the table, phone in hand, desperate. Medium shot.
 
 --- Prompt de vídeo com fala ---
-Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) at her desk surrounded by dozens of open browser tabs and sticky notes about different topics (food, travel, cars, fitness, makeup) covering her desk and monitor, overwhelmed expression. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Erro um: falar de tudo. Ninguém segue uma página sem tema." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) pacing in her dark apartment, laptop open on the table, phone in hand, desperate. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Meses a publicar todos os dias. E de repente, a conta já não era minha." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
-=== Cena 4 Erro 2 ===
+=== Cena 3 O pânico ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) looks at a calendar on the wall with only one day circled and the rest empty, embarrassed smile. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Notifications flood a phone screen (no readable text) while Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) sinks onto the sofa, hand over her mouth, the laptop light flickering.
 
---- Prompt de vídeo com fala ---
-Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) looks at a calendar on the wall with only one day circled and the rest empty, embarrassed smile. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Erro dois: publicar uma vez e desaparecer. Consistência vale mais do que perfeição." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+--- Prompt de animação (narração por cima) ---
+Notifications flood a phone screen (no readable text) while Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) sinks onto the sofa, hand over her mouth, the laptop light flickering.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 5 Erro 3 ===
-
---- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) scrolls on her phone with a disappointed face, seeing a post with a long boring first frame (no readable text). Close-up.
-
---- Prompt de vídeo com fala ---
-Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) scrolls on her phone with a disappointed face, seeing a post with a long boring first frame (no readable text). He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Erro três: começar o vídeo devagar. Tens um segundo para prender a pessoa." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
-=== Cena 6 Lição ===
+=== Cena 4 Dois dias ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) smiles confidently at the viewer, coffee cup in hand, city lights behind. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Next morning: Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch), exhausted, with dark circles, on the phone with support at her desk, coffee going cold, sticky notes everywhere.
+
+--- Prompt de animação (narração por cima) ---
+Next morning: Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch), exhausted, with dark circles, on the phone with support at her desk, coffee going cold, sticky notes everywhere.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+
+=== Cena 5 A solução ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Close-up of Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) turning on a security switch in her phone settings (no readable text), then looking at the viewer seriously.
 
 --- Prompt de vídeo com fala ---
-Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) smiles confidently at the viewer, coffee cup in hand, city lights behind. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Errar faz parte. Mostrar os erros é a estratégia. Qual destes já cometeste?" Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+Close-up of Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) turning on a security switch in her phone settings (no readable text), then looking at the viewer seriously.. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Ativa já a verificação em dois passos. Demora dois minutos." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+
+=== Cena 6 Partilha ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) by the window with a coffee, relieved, pointing at the viewer. Medium shot.
+
+--- Prompt de vídeo com fala ---
+Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) by the window with a coffee, relieved, pointing at the viewer. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Manda este vídeo a quem tem uma página. Pode salvar a conta dela." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
 === Extras ===
 
 --- Narração completa ---
-Publiquei sete dias seguidos. Resultado: quase zero.
-Três erros que cometi na primeira semana da minha página.
-Erro um: falar de tudo. Ninguém segue uma página sem tema.
-Erro dois: publicar uma vez e desaparecer. Consistência vale mais do que perfeição.
-Erro três: começar o vídeo devagar. Tens um segundo para prender a pessoa.
-Errar faz parte. Mostrar os erros é a estratégia. Qual destes já cometeste?
+Às três da manhã, alguém entrou na minha conta.
+Meses a publicar todos os dias. E de repente, a conta já não era minha.
+O pior? Eu não tinha ativado uma coisa muito simples.
+Demorei dois dias inteiros a recuperá-la.
+Ativa já a verificação em dois passos. Demora dois minutos.
+Manda este vídeo a quem tem uma página. Pode salvar a conta dela.
 
 --- Prompt de edição ---
 You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @billionaira.fenix. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
@@ -173,78 +173,78 @@ EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on th
 Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
 
 SCRIPT:
-Hook: "3 erros que cometi na primeira semana"
-Scene 1: "Publiquei sete dias seguidos. Resultado: quase zero."  [card: 7 DIAS. QUASE ZERO.]
-Scene 2: "Três erros que cometi na primeira semana da minha página."  [card: 3 ERROS]
-Scene 3: "Erro um: falar de tudo. Ninguém segue uma página sem tema."  [card: ERRO 1: SEM NICHO]
-Scene 4: "Erro dois: publicar uma vez e desaparecer. Consistência vale mais do que perfeição."  [card: ERRO 2: SEM CONSISTÊNCIA]
-Scene 5: "Erro três: começar o vídeo devagar. Tens um segundo para prender a pessoa."  [card: ERRO 3: GANCHO FRACO]
-Scene 6: "Errar faz parte. Mostrar os erros é a estratégia. Qual destes já cometeste?"
+Hook: "Às 3 da manhã, alguém entrou na minha conta."
+Scene 1: "Às três da manhã, alguém entrou na minha conta."  [card: 3H DA MANHÃ]
+Scene 2: "Meses a publicar todos os dias. E de repente, a conta já não era minha."  [card: JÁ NÃO ERA MINHA]
+Scene 3: "O pior? Eu não tinha ativado uma coisa muito simples."  [card: UMA COISA SIMPLES]
+Scene 4: "Demorei dois dias inteiros a recuperá-la."  [card: 2 DIAS]
+Scene 5: "Ativa já a verificação em dois passos. Demora dois minutos."  [card: ATIVA JÁ]
+Scene 6: "Manda este vídeo a quem tem uma página. Pode salvar a conta dela."  [card: MANDA A UMA AMIGA]
 
 --- Legenda do post ---
-3 erros que cometi na primeira semana
+Às 3 da manhã, alguém entrou na minha conta.
 
 #paginaanonima #marketingdigital #mulheresempreendedoras #instagramtips #crescernoinstagram
 
-=== Vídeo 3 · Como escolher o nicho ===
+=== Vídeo 3 · A mensagem que quase me fez desistir ===
 
-=== Cena 1 Cena 0 · Três meses ===
+=== Cena 1 Cena 0 · 2h da manhã ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) rips a page out of a notebook full of crossed-out ideas and throws it at a bin full of crumpled pages, frustrated, at night in her apartment.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Dark bedroom at 2 AM: a phone notification lights up a pillow; Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) reads it, tears forming in her eyes, her hand trembling.
 
 --- Prompt de animação (narração por cima) ---
-Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) rips a page out of a notebook full of crossed-out ideas and throws it at a bin full of crumpled pages, frustrated, at night in her apartment.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Dark bedroom at 2 AM: a phone notification lights up a pillow; Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) reads it, tears forming in her eyes, her hand trembling.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 2 Hook ===
-
---- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) stands in front of a whiteboard in a bright modern office, marker in hand, looking at the viewer. Medium shot.
-
---- Prompt de vídeo com fala ---
-Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) stands in front of a whiteboard in a bright modern office, marker in hand, looking at the viewer. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Não sabes sobre o que fazer a tua página anónima? Faz estas três perguntas." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
-=== Cena 3 Pergunta 1 ===
+=== Cena 2 Quase apaguei ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) sits with a notebook, a thought bubble above her showing books, plants and a coffee cup, smiling dreamily. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) sitting on the cold bathroom floor at night, phone in hand, mascara slightly smudged. Medium shot.
 
 --- Prompt de vídeo com fala ---
-Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) sits with a notebook, a thought bubble above her showing books, plants and a coffee cup, smiling dreamily. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Um: sobre o que conseguias falar todos os dias sem te cansares?" Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) sitting on the cold bathroom floor at night, phone in hand, mascara slightly smudged. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Dizia que a minha página era uma vergonha. E eu quase apaguei tudo." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
-=== Cena 4 Pergunta 2 ===
+=== Cena 3 O botão ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) looks at her phone and sees a stream of incoming direct messages lighting up the screen, intrigued expression. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Extreme close-up in slow motion: Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch)'s thumb hovering one millimetre above a red delete button on her phone (no readable text).
 
---- Prompt de vídeo com fala ---
-Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) looks at her phone and sees a stream of incoming direct messages lighting up the screen, intrigued expression. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Dois: que perguntas as pessoas já te fazem?" Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+--- Prompt de animação (narração por cima) ---
+Extreme close-up in slow motion: Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch)'s thumb hovering one millimetre above a red delete button on her phone (no readable text).. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 5 Pergunta 3 ===
+=== Cena 4 Outra mensagem ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) points at a framed photo of a small busy boutique with a smiling customer, explaining. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. The phone suddenly vibrates with a new message (no readable text); Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) stops, reads it, and her expression slowly changes from pain to surprise.
+
+--- Prompt de animação (narração por cima) ---
+The phone suddenly vibrates with a new message (no readable text); Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) stops, reads it, and her expression slowly changes from pain to surprise.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+
+=== Cena 5 A virada ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Morning light: Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) at her desk, energised, eyes still a bit red, smiling. Medium shot.
 
 --- Prompt de vídeo com fala ---
-Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) points at a framed photo of a small busy boutique with a smiling customer, explaining. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Três: há quem pague por soluções nesse tema?" Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+Morning light: Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) at her desk, energised, eyes still a bit red, smiling. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Uma mulher escreveu que os meus vídeos lhe deram coragem para começar. Uma chegou." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
 === Cena 6 Lição ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) circles one word on the whiteboard (no readable text), turns and smiles. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Luxury lifestyle look: high-rise city views at golden hour, royal blue and gold accents. Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) looks straight at the viewer, calm and strong. Medium close-up.
 
 --- Prompt de vídeo com fala ---
-Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) circles one word on the whiteboard (no readable text), turns and smiles. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Onde as três respostas se encontram, está o teu nicho. Guarda este vídeo." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+Fénix (elegant Black woman around 50, warm brown skin, shoulder-length soft dark curls, confident warm smile, royal-blue sleeveless wrap dress, delicate diamond necklace and stud earrings, slim gold watch) looks straight at the viewer, calm and strong. He/she looks at the camera and says in a warm, confident, elegant female voice, speaking European Portuguese: "Por cada pessoa que te critica, há outra que estás a ajudar. Não apagues." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
 === Extras ===
 
 --- Narração completa ---
-Escolhi o nicho errado e perdi três meses.
-Não sabes sobre o que fazer a tua página anónima? Faz estas três perguntas.
-Um: sobre o que conseguias falar todos os dias sem te cansares?
-Dois: que perguntas as pessoas já te fazem?
-Três: há quem pague por soluções nesse tema?
-Onde as três respostas se encontram, está o teu nicho. Guarda este vídeo.
+Alguém escreveu-me isto às duas da manhã.
+Dizia que a minha página era uma vergonha. E eu quase apaguei tudo.
+O dedo estava mesmo em cima do botão.
+Mas antes de carregar, chegou outra mensagem.
+Uma mulher escreveu que os meus vídeos lhe deram coragem para começar. Uma chegou.
+Por cada pessoa que te critica, há outra que estás a ajudar. Não apagues.
 
 --- Prompt de edição ---
 You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @billionaira.fenix. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
@@ -262,15 +262,15 @@ EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on th
 Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
 
 SCRIPT:
-Hook: "Como escolher o nicho da tua página anónima"
-Scene 1: "Escolhi o nicho errado e perdi três meses."  [card: 3 MESES PERDIDOS]
-Scene 2: "Não sabes sobre o que fazer a tua página anónima? Faz estas três perguntas."
-Scene 3: "Um: sobre o que conseguias falar todos os dias sem te cansares?"  [card: 1. O QUE TE APAIXONA]
-Scene 4: "Dois: que perguntas as pessoas já te fazem?"  [card: 2. O QUE TE PERGUNTAM]
-Scene 5: "Três: há quem pague por soluções nesse tema?"  [card: 3. HÁ PROCURA?]
-Scene 6: "Onde as três respostas se encontram, está o teu nicho. Guarda este vídeo."  [card: GUARDA 📌]
+Hook: "Alguém escreveu-me isto às 2 da manhã."
+Scene 1: "Alguém escreveu-me isto às duas da manhã."  [card: 2H DA MANHÃ]
+Scene 2: "Dizia que a minha página era uma vergonha. E eu quase apaguei tudo."  [card: QUASE APAGUEI TUDO]
+Scene 3: "O dedo estava mesmo em cima do botão."  [card: 1 MILÍMETRO]
+Scene 4: "Mas antes de carregar, chegou outra mensagem."  [card: OUTRA MENSAGEM]
+Scene 5: "Uma mulher escreveu que os meus vídeos lhe deram coragem para começar. Uma chegou."
+Scene 6: "Por cada pessoa que te critica, há outra que estás a ajudar. Não apagues."  [card: NÃO APAGUES]
 
 --- Legenda do post ---
-Como escolher o nicho da tua página anónima
+Alguém escreveu-me isto às 2 da manhã.
 
 #paginaanonima #marketingdigital #mulheresempreendedoras #instagramtips #crescernoinstagram

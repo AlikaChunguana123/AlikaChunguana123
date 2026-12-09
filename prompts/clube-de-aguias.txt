@@ -8,9 +8,9 @@ Photorealistic character reference sheet for an AI influencer, high-end studio p
 --- Prompt negativo ---
 cartoon, illustration, anime, 3D render, CGI look, plastic skin, airbrushed skin, doll-like face, waxy, oversaturated, text, letters, watermark, logo, blurry, extra fingers, deformed hands, distorted face, extra limbs, cropped head, low quality
 
-=== Vídeo 1 · A águia criada pelas galinhas / The eagle raised by chickens ===
+=== Vídeo 1 · O ovo roubado / The stolen egg ===
 
-=== Cena 1 Cena 0 · Ovo roubado ===
+=== Cena 1 Cena 0 · Roubado ===
 
 --- Prompt de imagem ---
 Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. Night on a high cliff: a farmer's hand reaches into an empty eagle nest and steals a large egg; moments later the mother bald eagle lands and screams at the empty nest, wings spread in the moonlight.
@@ -18,64 +18,64 @@ Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallo
 --- Prompt de animação (narração por cima) ---
 Night on a high cliff: a farmer's hand reaches into an empty eagle nest and steals a large egg; moments later the mother bald eagle lands and screams at the empty nest, wings spread in the moonlight.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 2 Hook ===
+=== Cena 2 O ninho errado ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. the Eagle (an anthropomorphic bald eagle with a white feathered head, sharp golden beak and wise amber eyes, wearing a tailored navy three-piece suit, white shirt, gold tie and gold pocket square, brown leather gloves on his talon-hands) sits in a leather armchair on a rocky mountain peak above the clouds at sunrise, hand on his chin, looking at the viewer. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. Dark barn: the farmer places the big eagle egg among small chicken eggs in a straw nest; a hen stares at it suspiciously.
 
 --- Prompt de animação (narração por cima) ---
-the Eagle (an anthropomorphic bald eagle with a white feathered head, sharp golden beak and wise amber eyes, wearing a tailored navy three-piece suit, white shirt, gold tie and gold pocket square, brown leather gloves on his talon-hands) sits in a leather armchair on a rocky mountain peak above the clouds at sunrise, hand on his chin, looking at the viewer. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Dark barn: the farmer places the big eagle egg among small chicken eggs in a straw nest; a hen stares at it suspiciously.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 3 O ovo ===
+=== Cena 3 Feio demais ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. A farmer gently places a large eagle egg among chicken eggs in a straw nest inside a rustic barn, a hen watching curiously. Warm morning light. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. Farmyard: a young eagle, much bigger than the chickens, hides his wings while a group of chickens crowd around him, pecking at him and mocking him.
 
 --- Prompt de animação (narração por cima) ---
-A farmer gently places a large eagle egg among chicken eggs in a straw nest inside a rustic barn, a hen watching curiously. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Farmyard: a young eagle, much bigger than the chickens, hides his wings while a group of chickens crowd around him, pecking at him and mocking him.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 4 Entre galinhas ===
+=== Cena 4 O reflexo ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. A young eagle (no suit) pecks at grain in a farmyard among chickens, wings folded, looking a little out of place, fence around them. Medium-wide shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. Night, moonlight: the young eagle looks into a water trough and sees his reflection with huge wings spread for the first time; he freezes.
 
 --- Prompt de animação (narração por cima) ---
-A young eagle (no suit) pecks at grain in a farmyard among chickens, wings folded, looking a little out of place, fence around them. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Night, moonlight: the young eagle looks into a water trough and sees his reflection with huge wings spread for the first time; he freezes.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 5 O céu ===
+=== Cena 5 A mãe ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. The young eagle in the farmyard looks up in awe at a majestic adult eagle soaring high in a bright blue sky, a chicken next to him shrugging. Low angle shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. Dawn: high in the sky, an adult bald eagle circles and screams; the young eagle looks up from the farmyard, recognising something.
 
 --- Prompt de animação (narração por cima) ---
-The young eagle in the farmyard looks up in awe at a majestic adult eagle soaring high in a bright blue sky, a chicken next to him shrugging. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Dawn: high in the sky, an adult bald eagle circles and screams; the young eagle looks up from the farmyard, recognising something.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 6 O voo ===
+=== Cena 6 O salto ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. The young eagle spreads his huge wings for the first time on top of the barn roof, wind blowing, chickens looking up in shock, then takes off into the sunrise. Dynamic wide shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. The young eagle jumps from the barn roof, falls toward the ground, then catches the wind at the last second and soars up while the chickens freeze.
 
 --- Prompt de animação (narração por cima) ---
-The young eagle spreads his huge wings for the first time on top of the barn roof, wind blowing, chickens looking up in shock, then takes off into the sunrise. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+The young eagle jumps from the barn roof, falls toward the ground, then catches the wind at the last second and soars up while the chickens freeze.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
 === Cena 7 Lição ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. the Eagle (an anthropomorphic bald eagle with a white feathered head, sharp golden beak and wise amber eyes, wearing a tailored navy three-piece suit, white shirt, gold tie and gold pocket square, brown leather gloves on his talon-hands) stands on the mountain peak with arms crossed, wind moving his feathers, golden sunrise behind him, looking at the viewer. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. the Eagle (an anthropomorphic bald eagle with a white feathered head, sharp golden beak and wise amber eyes, wearing a tailored navy three-piece suit, white shirt, gold tie and gold pocket square, brown leather gloves on his talon-hands) stands on the mountain peak at sunrise, wind in his feathers, looking at the viewer.
 
 --- Prompt de animação (narração por cima) ---
-the Eagle (an anthropomorphic bald eagle with a white feathered head, sharp golden beak and wise amber eyes, wearing a tailored navy three-piece suit, white shirt, gold tie and gold pocket square, brown leather gloves on his talon-hands) stands on the mountain peak with arms crossed, wind moving his feathers, golden sunrise behind him, looking at the viewer. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+the Eagle (an anthropomorphic bald eagle with a white feathered head, sharp golden beak and wise amber eyes, wearing a tailored navy three-piece suit, white shirt, gold tie and gold pocket square, brown leather gloves on his talon-hands) stands on the mountain peak at sunrise, wind in his feathers, looking at the viewer.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
 === Extras ===
 
 --- Narração completa (PT) ---
 Roubaram-lhe o ovo enquanto a mãe caçava.
-Uma águia viveu a vida inteira a pensar que era uma galinha.
-Um agricultor pôs o ovo dela no ninho das galinhas.
-Ela cresceu a ciscar o chão, como as outras.
-Um dia viu uma águia a voar lá no alto. 'Aquilo nunca vai ser para mim', pensou.
-Até ao dia em que abriu as asas.
-Às vezes não te falta talento. Falta-te sair do bando. Segue para o dia 1 do Mind Reset.
+E puseram-no no ninho das galinhas.
+Cresceu a ouvir que era estranho. Grande demais. Feio demais.
+Até à noite em que viu o seu reflexo.
+E lá em cima, uma águia gritava. Era a mãe dele.
+Saltou. Caiu. E depois… voou.
+Não és o que te disseram que eras. Segue para o dia 1 do Mind Reset.
 
 --- Prompt de edição (PT) ---
 You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @clube_de_aguias. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
@@ -93,23 +93,23 @@ EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on th
 Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
 
 SCRIPT:
-Hook: "Uma águia viveu a vida inteira a pensar que era galinha."
+Hook: "Roubaram-lhe o ovo enquanto a mãe caçava."
 Scene 1: "Roubaram-lhe o ovo enquanto a mãe caçava."  [card: ROUBADO / STOLEN]
-Scene 2: "Uma águia viveu a vida inteira a pensar que era uma galinha."
-Scene 3: "Um agricultor pôs o ovo dela no ninho das galinhas."
-Scene 4: "Ela cresceu a ciscar o chão, como as outras."
-Scene 5: "Um dia viu uma águia a voar lá no alto. 'Aquilo nunca vai ser para mim', pensou."  [card: NUNCA VAI SER PARA MIM?]
-Scene 6: "Até ao dia em que abriu as asas."
-Scene 7: "Às vezes não te falta talento. Falta-te sair do bando. Segue para o dia 1 do Mind Reset."  [card: DIA 1 / DAY 1]
+Scene 2: "E puseram-no no ninho das galinhas."
+Scene 3: "Cresceu a ouvir que era estranho. Grande demais. Feio demais."  [card: FEIO DEMAIS / TOO UGLY]
+Scene 4: "Até à noite em que viu o seu reflexo."  [card: O REFLEXO / THE REFLECTION]
+Scene 5: "E lá em cima, uma águia gritava. Era a mãe dele."  [card: A MÃE / HIS MOTHER]
+Scene 6: "Saltou. Caiu. E depois… voou."
+Scene 7: "Não és o que te disseram que eras. Segue para o dia 1 do Mind Reset."  [card: DIA 1 / DAY 1]
 
 --- Narration (EN) ---
 They stole his egg while his mother was hunting.
-An eagle lived his whole life thinking he was a chicken.
-A farmer placed his egg in a chicken's nest.
-He grew up pecking the ground, like the others.
-One day he saw an eagle soaring high. 'That will never be me,' he thought.
-Until the day he opened his wings.
-Sometimes you don't lack talent. You lack leaving the flock. Follow for day 1 of the Mind Reset.
+And put it in a chicken's nest.
+He grew up hearing he was strange. Too big. Too ugly.
+Until the night he saw his reflection.
+And high above, an eagle was screaming. It was his mother.
+He jumped. He fell. And then… he flew.
+You are not what they told you. Follow for day 1 of the Mind Reset.
 
 --- Editing prompt (EN) ---
 You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @eaglemindreset. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
@@ -127,23 +127,23 @@ EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on th
 Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
 
 SCRIPT:
-Hook: "An eagle lived his whole life thinking he was a chicken."
+Hook: "They stole his egg while his mother was hunting."
 Scene 1: "They stole his egg while his mother was hunting."  [card: ROUBADO / STOLEN]
-Scene 2: "An eagle lived his whole life thinking he was a chicken."
-Scene 3: "A farmer placed his egg in a chicken's nest."
-Scene 4: "He grew up pecking the ground, like the others."
-Scene 5: "One day he saw an eagle soaring high. 'That will never be me,' he thought."  [card: NUNCA VAI SER PARA MIM?]
-Scene 6: "Until the day he opened his wings."
-Scene 7: "Sometimes you don't lack talent. You lack leaving the flock. Follow for day 1 of the Mind Reset."  [card: DIA 1 / DAY 1]
+Scene 2: "And put it in a chicken's nest."
+Scene 3: "He grew up hearing he was strange. Too big. Too ugly."  [card: FEIO DEMAIS / TOO UGLY]
+Scene 4: "Until the night he saw his reflection."  [card: O REFLEXO / THE REFLECTION]
+Scene 5: "And high above, an eagle was screaming. It was his mother."  [card: A MÃE / HIS MOTHER]
+Scene 6: "He jumped. He fell. And then… he flew."
+Scene 7: "You are not what they told you. Follow for day 1 of the Mind Reset."  [card: DIA 1 / DAY 1]
 
 --- Legenda do post ---
-Uma águia viveu a vida inteira a pensar que era galinha. / An eagle lived his whole life thinking he was a chicken.
+Roubaram-lhe o ovo enquanto a mãe caçava. / They stole his egg while his mother was hunting.
 
 #mentalidade #mindset #motivacao #aguia #eaglemindset
 
-=== Vídeo 2 · Acima da tempestade / Above the storm ===
+=== Vídeo 2 · Trancado lá fora / Locked out ===
 
-=== Cena 1 Cena 0 · Trancado lá fora ===
+=== Cena 1 Cena 0 · Trancado ===
 
 --- Prompt de imagem ---
 Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. Storm at night: chickens slam the wooden door of the coop shut and lock it, leaving a young soaked eagle outside in the pouring rain; a lightning flash lights up his face.
@@ -151,55 +151,64 @@ Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallo
 --- Prompt de animação (narração por cima) ---
 Storm at night: chickens slam the wooden door of the coop shut and lock it, leaving a young soaked eagle outside in the pouring rain; a lightning flash lights up his face.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 2 Hook ===
+=== Cena 2 Riam-se ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. the Eagle (an anthropomorphic bald eagle with a white feathered head, sharp golden beak and wise amber eyes, wearing a tailored navy three-piece suit, white shirt, gold tie and gold pocket square, brown leather gloves on his talon-hands) stands at the edge of a cliff in his suit as dark storm clouds roll in, calm expression, looking at the viewer. Medium shot, dramatic light.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. The young eagle shivers against the coop wall in the rain while, through the cracks in the wood, the warm chickens inside laugh at him.
 
 --- Prompt de animação (narração por cima) ---
-the Eagle (an anthropomorphic bald eagle with a white feathered head, sharp golden beak and wise amber eyes, wearing a tailored navy three-piece suit, white shirt, gold tie and gold pocket square, brown leather gloves on his talon-hands) stands at the edge of a cliff in his suit as dark storm clouds roll in, calm expression, looking at the viewer. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+The young eagle shivers against the coop wall in the rain while, through the cracks in the wood, the warm chickens inside laugh at him.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 3 Galinhas ===
+=== Cena 3 O raio ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. Chickens panicking and running into a small wooden coop as rain starts and lightning flashes, feathers flying. Medium-wide shot, comedic.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. A lightning bolt splits the tree right next to the eagle; the trunk crashes down, sparks and rain everywhere.
 
 --- Prompt de animação (narração por cima) ---
-Chickens panicking and running into a small wooden coop as rain starts and lightning flashes, feathers flying. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+A lightning bolt splits the tree right next to the eagle; the trunk crashes down, sparks and rain everywhere.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 4 Águia ===
+=== Cena 4 O vento ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. A majestic eagle spreads its wings into the strong storm wind at the cliff edge, feathers blown back, rain around it. Low angle shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. A powerful gust of wind catches the young eagle's wings and lifts him off the ground for a second; his eyes widen in shock.
 
 --- Prompt de animação (narração por cima) ---
-A majestic eagle spreads its wings into the strong storm wind at the cliff edge, feathers blown back, rain around it. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+A powerful gust of wind catches the young eagle's wings and lifts him off the ground for a second; his eyes widen in shock.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
 === Cena 5 Acima ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. The eagle soars above the storm clouds into calm golden sunlight, the dark storm below. Epic wide shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. The eagle soars up through the storm clouds and breaks out into calm golden sunlight above them.
 
 --- Prompt de animação (narração por cima) ---
-The eagle soars above the storm clouds into calm golden sunlight, the dark storm below. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+The eagle soars up through the storm clouds and breaks out into calm golden sunlight above them.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 6 Lição ===
+=== Cena 6 De manhã ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. the Eagle (an anthropomorphic bald eagle with a white feathered head, sharp golden beak and wise amber eyes, wearing a tailored navy three-piece suit, white shirt, gold tie and gold pocket square, brown leather gloves on his talon-hands) sits in his leather armchair on the sunny mountain top, storm clouds far below, hand on chin, looking at the viewer. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. Morning: wet chickens come out of the coop and look around for him; high on the cliff, the eagle stands silhouetted against the sunrise.
 
 --- Prompt de animação (narração por cima) ---
-the Eagle (an anthropomorphic bald eagle with a white feathered head, sharp golden beak and wise amber eyes, wearing a tailored navy three-piece suit, white shirt, gold tie and gold pocket square, brown leather gloves on his talon-hands) sits in his leather armchair on the sunny mountain top, storm clouds far below, hand on chin, looking at the viewer. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Morning: wet chickens come out of the coop and look around for him; high on the cliff, the eagle stands silhouetted against the sunrise.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+
+=== Cena 7 Lição ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. the Eagle (an anthropomorphic bald eagle with a white feathered head, sharp golden beak and wise amber eyes, wearing a tailored navy three-piece suit, white shirt, gold tie and gold pocket square, brown leather gloves on his talon-hands) sits in his leather armchair on the sunny mountain top, storm clouds far below, looking at the viewer.
+
+--- Prompt de animação (narração por cima) ---
+the Eagle (an anthropomorphic bald eagle with a white feathered head, sharp golden beak and wise amber eyes, wearing a tailored navy three-piece suit, white shirt, gold tie and gold pocket square, brown leather gloves on his talon-hands) sits in his leather armchair on the sunny mountain top, storm clouds far below, looking at the viewer.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
 === Extras ===
 
 --- Narração completa (PT) ---
 As galinhas fecharam a porta… com ele lá fora.
-Quando vem a tempestade, as galinhas escondem-se.
-Fecham-se no galinheiro e esperam que passe.
-A águia faz outra coisa. Abre as asas e usa o vento.
-E sobe até ficar acima da tempestade.
-O problema que te assusta pode ser o vento que te faz subir.
+Lá dentro, riam-se. Cá fora, ele tremia.
+Depois, um raio partiu a árvore ao lado dele.
+E percebeu: o vento que o assustava… conseguia levantá-lo.
+Subiu até ficar acima da tempestade.
+De manhã, procuraram-no cá em baixo. Ele já não estava lá.
+Quem te fecha a porta pode estar a empurrar-te para voar.
 
 --- Prompt de edição (PT) ---
 You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @clube_de_aguias. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
@@ -217,21 +226,23 @@ EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on th
 Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
 
 SCRIPT:
-Hook: "Quando vem a tempestade, a águia não foge."
-Scene 1: "As galinhas fecharam a porta… com ele lá fora."  [card: TRANCADO LÁ FORA / LOCKED OUT]
-Scene 2: "Quando vem a tempestade, as galinhas escondem-se."
-Scene 3: "Fecham-se no galinheiro e esperam que passe."
-Scene 4: "A águia faz outra coisa. Abre as asas e usa o vento."  [card: USA O VENTO / USE THE WIND]
-Scene 5: "E sobe até ficar acima da tempestade."
-Scene 6: "O problema que te assusta pode ser o vento que te faz subir."
+Hook: "As galinhas fecharam a porta… com ele lá fora."
+Scene 1: "As galinhas fecharam a porta… com ele lá fora."  [card: TRANCADO / LOCKED OUT]
+Scene 2: "Lá dentro, riam-se. Cá fora, ele tremia."
+Scene 3: "Depois, um raio partiu a árvore ao lado dele."  [card: O RAIO / LIGHTNING]
+Scene 4: "E percebeu: o vento que o assustava… conseguia levantá-lo."  [card: O VENTO / THE WIND]
+Scene 5: "Subiu até ficar acima da tempestade."
+Scene 6: "De manhã, procuraram-no cá em baixo. Ele já não estava lá."
+Scene 7: "Quem te fecha a porta pode estar a empurrar-te para voar."  [card: VOA / FLY]
 
 --- Narration (EN) ---
 The chickens locked the door… with him still outside.
-When the storm comes, the chickens hide.
-They lock themselves in the coop and wait.
-The eagle does something else. He opens his wings and uses the wind.
-And rises until he's above the storm.
-The problem that scares you can be the wind that lifts you.
+Inside, they laughed. Outside, he was shaking.
+Then lightning split the tree right next to him.
+And he realised: the wind that scared him… could lift him.
+He rose until he was above the storm.
+In the morning, they looked for him down there. He was gone.
+Whoever locks you out might be pushing you to fly.
 
 --- Editing prompt (EN) ---
 You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @eaglemindreset. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
@@ -249,20 +260,21 @@ EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on th
 Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
 
 SCRIPT:
-Hook: "When the storm comes, the eagle doesn't run."
-Scene 1: "The chickens locked the door… with him still outside."  [card: TRANCADO LÁ FORA / LOCKED OUT]
-Scene 2: "When the storm comes, the chickens hide."
-Scene 3: "They lock themselves in the coop and wait."
-Scene 4: "The eagle does something else. He opens his wings and uses the wind."  [card: USA O VENTO / USE THE WIND]
-Scene 5: "And rises until he's above the storm."
-Scene 6: "The problem that scares you can be the wind that lifts you."
+Hook: "The chickens locked the door… with him outside."
+Scene 1: "The chickens locked the door… with him still outside."  [card: TRANCADO / LOCKED OUT]
+Scene 2: "Inside, they laughed. Outside, he was shaking."
+Scene 3: "Then lightning split the tree right next to him."  [card: O RAIO / LIGHTNING]
+Scene 4: "And he realised: the wind that scared him… could lift him."  [card: O VENTO / THE WIND]
+Scene 5: "He rose until he was above the storm."
+Scene 6: "In the morning, they looked for him down there. He was gone."
+Scene 7: "Whoever locks you out might be pushing you to fly."  [card: VOA / FLY]
 
 --- Legenda do post ---
-Quando vem a tempestade, a águia não foge. / When the storm comes, the eagle doesn't run.
+As galinhas fecharam a porta… com ele lá fora. / The chickens locked the door… with him outside.
 
 #mentalidade #mindset #motivacao #aguia #eaglemindset
 
-=== Vídeo 3 · Galinhas gastam, águias investem / Chickens spend, eagles invest ===
+=== Vídeo 3 · Ladrões / Thieves ===
 
 === Cena 1 Cena 0 · Ladrões ===
 
@@ -272,55 +284,64 @@ Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallo
 --- Prompt de animação (narração por cima) ---
 Snowy night: a group of chickens sneak up the rocks to the eagle's nest and start stealing corn from his storage box, looking around guiltily; the eagle's amber eye opens in the dark.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 2 Hook ===
+=== Cena 2 No verão ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. the Eagle (an anthropomorphic bald eagle with a white feathered head, sharp golden beak and wise amber eyes, wearing a tailored navy three-piece suit, white shirt, gold tie and gold pocket square, brown leather gloves on his talon-hands) sits at a mahogany desk in a cabin office overlooking snowy mountains, holding a single ear of golden corn, raised eyebrow. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. Summer flashback: chickens laughing and throwing corn in the air at a party while the young eagle carefully stores corn in a wooden box.
 
 --- Prompt de animação (narração por cima) ---
-the Eagle (an anthropomorphic bald eagle with a white feathered head, sharp golden beak and wise amber eyes, wearing a tailored navy three-piece suit, white shirt, gold tie and gold pocket square, brown leather gloves on his talon-hands) sits at a mahogany desk in a cabin office overlooking snowy mountains, holding a single ear of golden corn, raised eyebrow. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Summer flashback: chickens laughing and throwing corn in the air at a party while the young eagle carefully stores corn in a wooden box.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 3 Verão ===
+=== Cena 3 Janeiro ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. Summer farmyard: chickens feasting on a huge pile of corn, partying, throwing corn in the air, wearing tiny party hats. Medium-wide shot, comedic.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. Blizzard: a frozen, completely empty feeder; thin shivering chickens huddle together in the snow.
 
 --- Prompt de animação (narração por cima) ---
-Summer farmyard: chickens feasting on a huge pile of corn, partying, throwing corn in the air, wearing tiny party hats. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Blizzard: a frozen, completely empty feeder; thin shivering chickens huddle together in the snow.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 4 Águia ===
+=== Cena 4 Ele viu tudo ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. A young eagle (no suit) carefully stores corn and supplies in a neat wooden storage box in a high cliff nest while chickens laugh below. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. Night: the eagle watches silently from the shadows as the chickens steal; he does not move.
 
 --- Prompt de animação (narração por cima) ---
-A young eagle (no suit) carefully stores corn and supplies in a neat wooden storage box in a high cliff nest while chickens laugh below. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Night: the eagle watches silently from the shadows as the chickens steal; he does not move.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 5 Inverno ===
+=== Cena 5 A reviravolta ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. Snowy winter farmyard: hungry shivering chickens looking at an empty feeder; high above, the eagle's nest is warm with stored food. Wide shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. Morning: the eagle drops a bundle of corn down to the starving chickens; they look up at him, ashamed.
 
 --- Prompt de animação (narração por cima) ---
-Snowy winter farmyard: hungry shivering chickens looking at an empty feeder; high above, the eagle's nest is warm with stored food. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Morning: the eagle drops a bundle of corn down to the starving chickens; they look up at him, ashamed.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 6 Lição ===
+=== Cena 6 A regra ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. the Eagle (an anthropomorphic bald eagle with a white feathered head, sharp golden beak and wise amber eyes, wearing a tailored navy three-piece suit, white shirt, gold tie and gold pocket square, brown leather gloves on his talon-hands) by the fireplace in his cabin office, holding the ear of corn, warm light, looking at the viewer. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. Spring: the chickens now carefully store corn in their own wooden box while the eagle watches from above.
 
 --- Prompt de animação (narração por cima) ---
-the Eagle (an anthropomorphic bald eagle with a white feathered head, sharp golden beak and wise amber eyes, wearing a tailored navy three-piece suit, white shirt, gold tie and gold pocket square, brown leather gloves on his talon-hands) by the fireplace in his cabin office, holding the ear of corn, warm light, looking at the viewer. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Spring: the chickens now carefully store corn in their own wooden box while the eagle watches from above.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+
+=== Cena 7 Lição ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Epic nature documentary realism: majestic mountain landscapes, dramatic golden-hour sky; the eagle looks like a real bald eagle with real feathers, the suit is real tailored fabric. the Eagle (an anthropomorphic bald eagle with a white feathered head, sharp golden beak and wise amber eyes, wearing a tailored navy three-piece suit, white shirt, gold tie and gold pocket square, brown leather gloves on his talon-hands) by the fireplace in his mountain cabin, holding an ear of corn, looking at the viewer.
+
+--- Prompt de animação (narração por cima) ---
+the Eagle (an anthropomorphic bald eagle with a white feathered head, sharp golden beak and wise amber eyes, wearing a tailored navy three-piece suit, white shirt, gold tie and gold pocket square, brown leather gloves on his talon-hands) by the fireplace in his mountain cabin, holding an ear of corn, looking at the viewer.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
 === Extras ===
 
 --- Narração completa (PT) ---
 No inverno, as galinhas que se riam dele vieram roubar-lhe a comida.
-Porque é que as galinhas nunca têm milho no inverno?
-No verão, comem tudo o que apanham. Cada grão.
-A águia guarda uma parte. Sempre. Mesmo quando é pouco.
-Chega o inverno. As galinhas passam fome.
-Não é o que ganhas. É o que guardas antes de gastar. Paga-te a ti primeiro.
+No verão, riam-se dele por guardar comida.
+Agora era janeiro. E eles não tinham nada.
+Ele viu tudo. E não fez nada.
+De manhã, atirou-lhes milho. Mas só desta vez.
+E ensinou-lhes a regra: guarda primeiro, gasta depois.
+Paga-te a ti primeiro. Ou alguém vai ter de te salvar no inverno.
 
 --- Prompt de edição (PT) ---
 You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @clube_de_aguias. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
@@ -338,21 +359,23 @@ EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on th
 Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
 
 SCRIPT:
-Hook: "Porque é que as galinhas nunca têm milho no inverno?"
+Hook: "No inverno, vieram roubar-lhe a comida."
 Scene 1: "No inverno, as galinhas que se riam dele vieram roubar-lhe a comida."  [card: LADRÕES / THIEVES]
-Scene 2: "Porque é que as galinhas nunca têm milho no inverno?"
-Scene 3: "No verão, comem tudo o que apanham. Cada grão."  [card: GASTAM TUDO / SPEND IT ALL]
-Scene 4: "A águia guarda uma parte. Sempre. Mesmo quando é pouco."  [card: POUPA PRIMEIRO / SAVE FIRST]
-Scene 5: "Chega o inverno. As galinhas passam fome."  [card: INVERNO / WINTER]
-Scene 6: "Não é o que ganhas. É o que guardas antes de gastar. Paga-te a ti primeiro."  [card: PAGA-TE PRIMEIRO / PAY YOURSELF FIRST]
+Scene 2: "No verão, riam-se dele por guardar comida."  [card: RIRAM-SE / THEY LAUGHED]
+Scene 3: "Agora era janeiro. E eles não tinham nada."
+Scene 4: "Ele viu tudo. E não fez nada."  [card: NÃO FEZ NADA? / DID NOTHING?]
+Scene 5: "De manhã, atirou-lhes milho. Mas só desta vez."  [card: SÓ DESTA VEZ / ONLY ONCE]
+Scene 6: "E ensinou-lhes a regra: guarda primeiro, gasta depois."  [card: GUARDA PRIMEIRO / SAVE FIRST]
+Scene 7: "Paga-te a ti primeiro. Ou alguém vai ter de te salvar no inverno."
 
 --- Narration (EN) ---
 In winter, the chickens who laughed at him came to steal his food.
-Why do chickens never have corn in winter?
-In summer, they eat everything they find. Every grain.
-The eagle saves a part. Always. Even when it's little.
-Winter comes. The chickens go hungry.
-It's not what you earn. It's what you keep before you spend. Pay yourself first.
+In summer, they laughed at him for saving food.
+Now it was January. And they had nothing.
+He saw everything. And did nothing.
+In the morning, he threw them corn. But only this once.
+And he taught them the rule: save first, spend later.
+Pay yourself first. Or someone will have to save you in winter.
 
 --- Editing prompt (EN) ---
 You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @eaglemindreset. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
@@ -370,15 +393,16 @@ EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on th
 Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
 
 SCRIPT:
-Hook: "Why do chickens never have corn in winter?"
+Hook: "In winter, they came to steal his food."
 Scene 1: "In winter, the chickens who laughed at him came to steal his food."  [card: LADRÕES / THIEVES]
-Scene 2: "Why do chickens never have corn in winter?"
-Scene 3: "In summer, they eat everything they find. Every grain."  [card: GASTAM TUDO / SPEND IT ALL]
-Scene 4: "The eagle saves a part. Always. Even when it's little."  [card: POUPA PRIMEIRO / SAVE FIRST]
-Scene 5: "Winter comes. The chickens go hungry."  [card: INVERNO / WINTER]
-Scene 6: "It's not what you earn. It's what you keep before you spend. Pay yourself first."  [card: PAGA-TE PRIMEIRO / PAY YOURSELF FIRST]
+Scene 2: "In summer, they laughed at him for saving food."  [card: RIRAM-SE / THEY LAUGHED]
+Scene 3: "Now it was January. And they had nothing."
+Scene 4: "He saw everything. And did nothing."  [card: NÃO FEZ NADA? / DID NOTHING?]
+Scene 5: "In the morning, he threw them corn. But only this once."  [card: SÓ DESTA VEZ / ONLY ONCE]
+Scene 6: "And he taught them the rule: save first, spend later."  [card: GUARDA PRIMEIRO / SAVE FIRST]
+Scene 7: "Pay yourself first. Or someone will have to save you in winter."
 
 --- Legenda do post ---
-Porque é que as galinhas nunca têm milho no inverno? / Why do chickens never have corn in winter?
+No inverno, vieram roubar-lhe a comida. / In winter, they came to steal his food.
 
 #mentalidade #mindset #motivacao #aguia #eaglemindset

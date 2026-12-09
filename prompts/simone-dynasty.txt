@@ -1,5 +1,5 @@
 ############################################################
-@SIMONE_DYNASTY ENGLISH + PORTUGUÊS (PT)
+@SIMONE_DYNASTY ENGLISH
 ############################################################
 
 --- Personagem: prompt de imagem (faz primeiro) ---
@@ -8,113 +8,81 @@ Photorealistic character reference sheet for an AI influencer, high-end studio p
 --- Prompt negativo ---
 cartoon, illustration, anime, 3D render, CGI look, plastic skin, airbrushed skin, doll-like face, waxy, oversaturated, text, letters, watermark, logo, blurry, extra fingers, deformed hands, distorted face, extra limbs, cropped head, low quality
 
-=== Vídeo 1 · A regra do envelope / The envelope rule ===
+=== Vídeo 1 · The envelope my brother tried to steal ===
 
-=== Cena 1 Cena 0 · Traição no funeral ===
+=== Cena 1 Cena 0 · The funeral ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Funeral reception in a grand old house, black dresses and lilies: a man in a dark suit secretly slides a sealed cream envelope with a red wax seal into his inside jacket pocket; in a gilded mirror behind him, an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch in black, with pearls, sees everything. Her eyes harden.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Funeral reception in a grand old house, black dresses and lilies: a man in a dark suit secretly slides a sealed cream envelope with a red wax seal into his inside jacket pocket; in a gilded mirror behind him, an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch, dressed in black, sees everything. Her eyes harden.
 
 --- Prompt de animação (narração por cima) ---
-Funeral reception in a grand old house, black dresses and lilies: a man in a dark suit secretly slides a sealed cream envelope with a red wax seal into his inside jacket pocket; in a gilded mirror behind him, an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch in black, with pearls, sees everything. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Funeral reception in a grand old house, black dresses and lilies: a man in a dark suit secretly slides a sealed cream envelope with a red wax seal into his inside jacket pocket; in a gilded mirror behind him, an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch, dressed in black, sees everything. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 2 Hook ===
-
---- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sits in a burgundy wingback chair in her wood-panelled library, holding up an old cream envelope with a red wax seal, looking at the viewer with a knowing smile. Medium shot, fireplace glow.
-
---- Vídeo com fala (EN) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sits in a burgundy wingback chair in her wood-panelled library, holding up an old cream envelope with a red wax seal, looking at the viewer with a knowing smile. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "My grandmother gave me one envelope and one rule. Three generations later, we still follow it." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
---- Vídeo com fala (PT) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sits in a burgundy wingback chair in her wood-panelled library, holding up an old cream envelope with a red wax seal, looking at the viewer with a knowing smile. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking European Portuguese: "A minha avó deu-me um envelope e uma regra. Três gerações depois, ainda a seguimos." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
-=== Cena 3 A avó ===
+=== Cena 2 More than the house ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Warm 1980s flashback: an elegant grandmother in pearls and a green dress at an antique writing desk hands a sealed cream envelope to her 20-year-old self with the same curls, both smiling. Medium shot, golden light.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch in her wood-panelled library holding the old cream envelope with the broken red wax seal. Medium shot.
+
+--- Prompt de vídeo com fala ---
+an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch in her wood-panelled library holding the old cream envelope with the broken red wax seal. He/she looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "Grandmother left one envelope. My brother wanted it more than the house." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+
+=== Cena 3 Caught ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Back at the funeral: an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch grabs her brother's wrist in front of the whole family; the guests turn around in shock, a glass falls.
 
 --- Prompt de animação (narração por cima) ---
-Warm 1980s flashback: an elegant grandmother in pearls and a green dress at an antique writing desk hands a sealed cream envelope to her 20-year-old self with the same curls, both smiling. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Back at the funeral: an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch grabs her brother's wrist in front of the whole family; the guests turn around in shock, a glass falls.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 4 Os 10% ===
+=== Cena 4 No money ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Close-up top view of elegant hands with a gold watch dividing banknotes into a small neat pile and a bigger pile on a mahogany desk, the small pile going into the cream envelope.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Close-up on a mahogany desk: the envelope is opened and there is no money inside, only a single handwritten card (no readable text) and a small leather ledger.
 
 --- Prompt de animação (narração por cima) ---
-Close-up top view of elegant hands with a gold watch dividing banknotes into a small neat pile and a bigger pile on a mahogany desk, the small pile going into the cream envelope.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Close-up on a mahogany desk: the envelope is opened and there is no money inside, only a single handwritten card (no readable text) and a small leather ledger.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 5 A diferença ===
-
---- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch leans forward in her chair, one eyebrow raised, teacup in hand. Medium close-up.
-
---- Vídeo com fala (EN) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch leans forward in her chair, one eyebrow raised, teacup in hand. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "Most people save what's left. Old money spends what's left." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
---- Vídeo com fala (PT) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch leans forward in her chair, one eyebrow raised, teacup in hand. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking European Portuguese: "A maioria poupa o que sobra. O dinheiro antigo gasta o que sobra." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
-=== Cena 6 Ação ===
+=== Cena 5 The rule ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch points gently at the viewer with a warm smile, the envelope on the side table. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Close-up top view of elegant hands with a gold watch dividing banknotes into a small pile and a bigger pile, the small pile going into the envelope.
 
---- Vídeo com fala (EN) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch points gently at the viewer with a warm smile, the envelope on the side table. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "Do it with your next paycheck. Comment 'ENVELOPE' if you're starting this month." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+--- Prompt de animação (narração por cima) ---
+Close-up top view of elegant hands with a gold watch dividing banknotes into a small pile and a bigger pile, the small pile going into the envelope.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
---- Vídeo com fala (PT) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch points gently at the viewer with a warm smile, the envelope on the side table. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking European Portuguese: "Faz isto com o teu próximo salário. Comenta 'ENVELOPE' se começas este mês." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+=== Cena 6 Four years ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sitting in her burgundy wingback chair, raised eyebrow, teacup in hand. Medium close-up.
+
+--- Prompt de vídeo com fala ---
+an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sitting in her burgundy wingback chair, raised eyebrow, teacup in hand. He/she looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "My brother spent his whole inheritance in four years. I still live by that card." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+
+=== Cena 7 Action ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch points gently at the viewer with a confident smile. Medium shot.
+
+--- Prompt de vídeo com fala ---
+an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch points gently at the viewer with a confident smile. He/she looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "Start with your next paycheck. Comment ENVELOPE if you're in." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
 === Extras ===
 
---- Narração completa (PT) ---
-O meu próprio irmão tentou roubar este envelope no funeral da minha avó.
-A minha avó deu-me um envelope e uma regra. Três gerações depois, ainda a seguimos.
-Sempre que entra dinheiro, antes de gastares um cêntimo, uma parte vai para o envelope.
-Dez por cento. Não o que sobra no fim do mês. Primeiro.
-A maioria poupa o que sobra. O dinheiro antigo gasta o que sobra.
-Faz isto com o teu próximo salário. Comenta 'ENVELOPE' se começas este mês.
-
---- Prompt de edição (PT) ---
-You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @simone_dynasty. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
-
-FORMAT: vertical 9:16, 1080x1920, 30 fps. Crop horizontal clips to vertical, keeping faces inside the frame. Trim silences and dead frames. Remove any AI watermark. Fast pace, no shot longer than about 5 seconds without a zoom or cut.
-
-SUBTITLES (English + Português (PT), exactly what is said): big bold ALL CAPS, 2-3 words at a time, white with a thick black outline, lower-middle of the screen (about 30% from the bottom), pop-in animation. Keywords in RED (#E5202B): RICH, OLD MONEY, FIRST, ENVELOPE, 10%, 72 HOURS, CASH, VALUE, KEEP, PRICE, PRIORITY, ASSET, LIABILITY / RICO, PRIMEIRO, ENVELOPE, 72 HORAS, GUARDAS, PREÇO, PRIORIDADE, ATIVO, PASSIVO.
-
-COLD OPEN (scene 1): start mid-action with no fade-in and no logo; the first frame must already be tense. Add a low boom + short riser under the first second, show the suspense card big in the first second, then cut hard to the next scene. TEXT CARDS: the hook text for the first 3 seconds and the short card texts below, big and bold with a pop-in. IMPORTANT: never put any text over a face; place cards in the middle of the screen over the body or background.
-
-MUSIC AND SOUND: soft jazz piano / classy lo-fi (or a trending sound added in the app), about 10-15% volume, ducked under the voice. If you can only generate music with code and it sounds cheap, leave music out and tell me (I'll add a trending sound in the app). Whoosh on transitions, a soft pop when each card appears.
-
-EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on the hook, fade out at the end.
-
-Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
-
-SCRIPT:
-Hook: "A minha avó deu-me uma regra sobre dinheiro."
-Scene 1: "O meu próprio irmão tentou roubar este envelope no funeral da minha avó."  [card: O MEU IRMÃO…]
-Scene 2: "A minha avó deu-me um envelope e uma regra. Três gerações depois, ainda a seguimos."  [card: 1 ENVELOPE · 1 REGRA]
-Scene 3: "Sempre que entra dinheiro, antes de gastares um cêntimo, uma parte vai para o envelope."
-Scene 4: "Dez por cento. Não o que sobra no fim do mês. Primeiro."  [card: 10% PRIMEIRO]
-Scene 5: "A maioria poupa o que sobra. O dinheiro antigo gasta o que sobra."
-Scene 6: "Faz isto com o teu próximo salário. Comenta 'ENVELOPE' se começas este mês."  [card: COMENTA: ENVELOPE]
-
---- Narration (EN) ---
+--- Narração completa ---
 My own brother tried to steal this envelope at our grandmother's funeral.
-My grandmother gave me one envelope and one rule. Three generations later, we still follow it.
-Every time money comes in, before you spend a single cent, one part goes in the envelope.
-Ten percent. Not what's left at the end of the month. First.
-Most people save what's left. Old money spends what's left.
-Do it with your next paycheck. Comment 'ENVELOPE' if you're starting this month.
+Grandmother left one envelope. My brother wanted it more than the house.
+I caught his wrist in front of the whole family.
+Inside, there was no money. Just one rule.
+Ten percent of everything goes in first. Before you spend a single cent.
+My brother spent his whole inheritance in four years. I still live by that card.
+Start with your next paycheck. Comment ENVELOPE if you're in.
 
---- Editing prompt (EN) ---
+--- Prompt de edição ---
 You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @simone_dynasty. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
 
 FORMAT: vertical 9:16, 1080x1920, 30 fps. Crop horizontal clips to vertical, keeping faces inside the frame. Trim silences and dead frames. Remove any AI watermark. Fast pace, no shot longer than about 5 seconds without a zoom or cut.
 
-SUBTITLES (English, exactly what is said): big bold ALL CAPS, 2-3 words at a time, white with a thick black outline, lower-middle of the screen (about 30% from the bottom), pop-in animation. Keywords in RED (#E5202B): RICH, OLD MONEY, FIRST, ENVELOPE, 10%, 72 HOURS, CASH, VALUE, KEEP, PRICE, PRIORITY, ASSET, LIABILITY / RICO, PRIMEIRO, ENVELOPE, 72 HORAS, GUARDAS, PREÇO, PRIORIDADE, ATIVO, PASSIVO.
+SUBTITLES (English, exactly what is said): big bold ALL CAPS, 2-3 words at a time, white with a thick black outline, lower-middle of the screen (about 30% from the bottom), pop-in animation. Keywords in RED (#E5202B): BROTHER, CAUGHT, NO MONEY, 10%, FIRST, ENVELOPE, CUT, 72 HOURS, CREDIT, REPOSSESSED, KEEP, BETRAYED, SECRETS, PRICE, FORGED, ASSET, LIABILITY.
 
 COLD OPEN (scene 1): start mid-action with no fade-in and no logo; the first frame must already be tense. Add a low boom + short riser under the first second, show the suspense card big in the first second, then cut hard to the next scene. TEXT CARDS: the hook text for the first 3 seconds and the short card texts below, big and bold with a pop-in. IMPORTANT: never put any text over a face; place cards in the middle of the screen over the body or background.
 
@@ -125,22 +93,23 @@ EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on th
 Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
 
 SCRIPT:
-Hook: "My grandmother gave me one rule about money."
-Scene 1: "My own brother tried to steal this envelope at our grandmother's funeral."  [card: O MEU IRMÃO…]
-Scene 2: "My grandmother gave me one envelope and one rule. Three generations later, we still follow it."  [card: 1 ENVELOPE · 1 REGRA]
-Scene 3: "Every time money comes in, before you spend a single cent, one part goes in the envelope."
-Scene 4: "Ten percent. Not what's left at the end of the month. First."  [card: 10% PRIMEIRO]
-Scene 5: "Most people save what's left. Old money spends what's left."
-Scene 6: "Do it with your next paycheck. Comment 'ENVELOPE' if you're starting this month."  [card: COMENTA: ENVELOPE]
+Hook: "My own brother tried to steal this envelope at our grandmother's funeral."
+Scene 1: "My own brother tried to steal this envelope at our grandmother's funeral."  [card: MY OWN BROTHER…]
+Scene 2: "Grandmother left one envelope. My brother wanted it more than the house."  [card: MORE THAN THE HOUSE]
+Scene 3: "I caught his wrist in front of the whole family."  [card: CAUGHT]
+Scene 4: "Inside, there was no money. Just one rule."  [card: NO MONEY]
+Scene 5: "Ten percent of everything goes in first. Before you spend a single cent."  [card: 10% FIRST]
+Scene 6: "My brother spent his whole inheritance in four years. I still live by that card."  [card: 4 YEARS]
+Scene 7: "Start with your next paycheck. Comment ENVELOPE if you're in."  [card: COMMENT: ENVELOPE]
 
 --- Legenda do post ---
-A minha avó deu-me uma regra sobre dinheiro. / My grandmother gave me one rule about money.
+My own brother tried to steal this envelope at our grandmother's funeral.
 
-#oldmoney #dinheiro #financaspessoais #mentalidaderica #moneytips
+#oldmoney #moneytips #wealthmindset #personalfinance #financialliteracy
 
-=== Vídeo 2 · A regra das 72 horas / The 72-hour rule ===
+=== Vídeo 2 · My best friend was getting a cut ===
 
-=== Cena 1 Cena 0 · A melhor amiga ===
+=== Cena 1 Cena 0 · The cut ===
 
 --- Prompt de imagem ---
 Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Luxury boutique: while an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch admires a handbag in the mirror, behind her back her best friend secretly takes folded banknotes from the smiling saleswoman and hides them in her purse.
@@ -148,74 +117,71 @@ Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallo
 --- Prompt de animação (narração por cima) ---
 Luxury boutique: while an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch admires a handbag in the mirror, behind her back her best friend secretly takes folded banknotes from the smiling saleswoman and hides them in her purse.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 2 Hook ===
+=== Cena 2 You deserve it ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch in an elegant boutique with marble floors, holding a beautiful burgundy designer handbag, admiring it, then smiling knowingly at the viewer. Medium shot.
-
---- Vídeo com fala (EN) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch in an elegant boutique with marble floors, holding a beautiful burgundy designer handbag, admiring it, then smiling knowingly at the viewer. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "I never buy anything over five hundred on the same day I see it." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
---- Vídeo com fala (PT) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch in an elegant boutique with marble floors, holding a beautiful burgundy designer handbag, admiring it, then smiling knowingly at the viewer. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking European Portuguese: "Nunca compro nada acima de quinhentos euros no mesmo dia em que o vejo." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
-=== Cena 3 Sair ===
-
---- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch hands the handbag back to a smiling saleswoman and walks toward the glass door of the boutique, looking back at the viewer. Medium-wide shot.
-
---- Vídeo com fala (EN) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch hands the handbag back to a smiling saleswoman and walks toward the glass door of the boutique, looking back at the viewer. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "I walk out. And I give it seventy-two hours." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
---- Vídeo com fala (PT) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch hands the handbag back to a smiling saleswoman and walks toward the glass door of the boutique, looking back at the viewer. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking European Portuguese: "Saio da loja. E dou-lhe setenta e duas horas." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
-=== Cena 4 Três dias ===
-
---- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch reads a book in her library armchair while a wall calendar beside her flips pages, the light changing from morning to night three times. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch at the boutique counter holding a card over the payment terminal while her best friend leans in, smiling, whispering in her ear.
 
 --- Prompt de animação (narração por cima) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch reads a book in her library armchair while a wall calendar beside her flips pages, the light changing from morning to night three times. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch at the boutique counter holding a card over the payment terminal while her best friend leans in, smiling, whispering in her ear.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 5 A verdade ===
-
---- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch laughs warmly, head tilted back slightly, teacup in hand. Medium close-up.
-
---- Vídeo com fala (EN) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch laughs warmly, head tilted back slightly, teacup in hand. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "Most of the time? I've forgotten it even existed." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
---- Vídeo com fala (PT) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch laughs warmly, head tilted back slightly, teacup in hand. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking European Portuguese: "Na maioria das vezes? Já nem me lembro que existia." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
-=== Cena 6 Ação ===
+=== Cena 3 The mirror ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sets her teacup down and looks straight at the viewer, calm and wise. Medium close-up.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Close-up of a boutique mirror: an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch's eyes catch the reflection of the saleswoman slipping an envelope to her friend.
 
---- Vídeo com fala (EN) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sets her teacup down and looks straight at the viewer, calm and wise. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "Impulse is expensive, darling. Patience is free. Try it this week." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+--- Prompt de animação (narração por cima) ---
+Close-up of a boutique mirror: an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch's eyes catch the reflection of the saleswoman slipping an envelope to her friend.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
---- Vídeo com fala (PT) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sets her teacup down and looks straight at the viewer, calm and wise. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking European Portuguese: "O impulso sai caro, querida. A paciência é grátis. Experimenta esta semana." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+=== Cena 4 The rule ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch hands the bag back to the saleswoman and walks toward the glass door, looking at the viewer. Medium shot.
+
+--- Prompt de vídeo com fala ---
+an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch hands the bag back to the saleswoman and walks toward the glass door, looking at the viewer. He/she looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "That day I made a rule: anything over five hundred, I wait seventy-two hours." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+
+=== Cena 5 Three days ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch reads a book in her library armchair while a wall calendar beside her flips pages, the light changing from morning to night three times.
+
+--- Prompt de animação (narração por cima) ---
+an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch reads a book in her library armchair while a wall calendar beside her flips pages, the light changing from morning to night three times.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+
+=== Cena 6 The truth ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch laughs warmly, teacup in hand. Medium close-up.
+
+--- Prompt de vídeo com fala ---
+an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch laughs warmly, teacup in hand. He/she looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "Most of the time, I forget I ever wanted it." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+
+=== Cena 7 Question ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sets her teacup down, calm and wise, looking at the viewer. Medium close-up.
+
+--- Prompt de vídeo com fala ---
+an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sets her teacup down, calm and wise, looking at the viewer. He/she looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "Impulse is expensive, darling. Who in your life always says 'you deserve it'?" Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
 === Extras ===
 
---- Narração completa (PT) ---
-A minha melhor amiga insistiu para eu comprar. Depois descobri que ela ganhava comissão.
-Nunca compro nada acima de quinhentos euros no mesmo dia em que o vejo.
-Saio da loja. E dou-lhe setenta e duas horas.
-Se depois de três dias ainda o quero, e cabe no plano, compro. A pronto.
-Na maioria das vezes? Já nem me lembro que existia.
-O impulso sai caro, querida. A paciência é grátis. Experimenta esta semana.
+--- Narração completa ---
+My best friend begged me to buy it. Then I found out she was getting a cut.
+'You deserve it,' she kept saying. Every single time.
+Then I saw it in the mirror.
+That day I made a rule: anything over five hundred, I wait seventy-two hours.
+No friend. No saleswoman. Just me and three days.
+Most of the time, I forget I ever wanted it.
+Impulse is expensive, darling. Who in your life always says 'you deserve it'?
 
---- Prompt de edição (PT) ---
+--- Prompt de edição ---
 You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @simone_dynasty. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
 
 FORMAT: vertical 9:16, 1080x1920, 30 fps. Crop horizontal clips to vertical, keeping faces inside the frame. Trim silences and dead frames. Remove any AI watermark. Fast pace, no shot longer than about 5 seconds without a zoom or cut.
 
-SUBTITLES (English + Português (PT), exactly what is said): big bold ALL CAPS, 2-3 words at a time, white with a thick black outline, lower-middle of the screen (about 30% from the bottom), pop-in animation. Keywords in RED (#E5202B): RICH, OLD MONEY, FIRST, ENVELOPE, 10%, 72 HOURS, CASH, VALUE, KEEP, PRICE, PRIORITY, ASSET, LIABILITY / RICO, PRIMEIRO, ENVELOPE, 72 HORAS, GUARDAS, PREÇO, PRIORIDADE, ATIVO, PASSIVO.
+SUBTITLES (English, exactly what is said): big bold ALL CAPS, 2-3 words at a time, white with a thick black outline, lower-middle of the screen (about 30% from the bottom), pop-in animation. Keywords in RED (#E5202B): BROTHER, CAUGHT, NO MONEY, 10%, FIRST, ENVELOPE, CUT, 72 HOURS, CREDIT, REPOSSESSED, KEEP, BETRAYED, SECRETS, PRICE, FORGED, ASSET, LIABILITY.
 
 COLD OPEN (scene 1): start mid-action with no fade-in and no logo; the first frame must already be tense. Add a low boom + short riser under the first second, show the suspense card big in the first second, then cut hard to the next scene. TEXT CARDS: the hook text for the first 3 seconds and the short card texts below, big and bold with a pop-in. IMPORTANT: never put any text over a face; place cards in the middle of the screen over the body or background.
 
@@ -226,54 +192,23 @@ EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on th
 Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
 
 SCRIPT:
-Hook: "Nunca compro nada caro no mesmo dia."
-Scene 1: "A minha melhor amiga insistiu para eu comprar. Depois descobri que ela ganhava comissão."  [card: ELA GANHAVA COMISSÃO]
-Scene 2: "Nunca compro nada acima de quinhentos euros no mesmo dia em que o vejo."  [card: +500 = ESPERA]
-Scene 3: "Saio da loja. E dou-lhe setenta e duas horas."  [card: 72 HORAS]
-Scene 4: "Se depois de três dias ainda o quero, e cabe no plano, compro. A pronto."
-Scene 5: "Na maioria das vezes? Já nem me lembro que existia."
-Scene 6: "O impulso sai caro, querida. A paciência é grátis. Experimenta esta semana."  [card: EXPERIMENTA 7 DIAS]
-
---- Narration (EN) ---
-My best friend begged me to buy it. Then I found out she was getting a commission.
-I never buy anything over five hundred on the same day I see it.
-I walk out. And I give it seventy-two hours.
-If after three days I still want it, and it fits the plan, I buy it. In cash.
-Most of the time? I've forgotten it even existed.
-Impulse is expensive, darling. Patience is free. Try it this week.
-
---- Editing prompt (EN) ---
-You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @simone_dynasty. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
-
-FORMAT: vertical 9:16, 1080x1920, 30 fps. Crop horizontal clips to vertical, keeping faces inside the frame. Trim silences and dead frames. Remove any AI watermark. Fast pace, no shot longer than about 5 seconds without a zoom or cut.
-
-SUBTITLES (English, exactly what is said): big bold ALL CAPS, 2-3 words at a time, white with a thick black outline, lower-middle of the screen (about 30% from the bottom), pop-in animation. Keywords in RED (#E5202B): RICH, OLD MONEY, FIRST, ENVELOPE, 10%, 72 HOURS, CASH, VALUE, KEEP, PRICE, PRIORITY, ASSET, LIABILITY / RICO, PRIMEIRO, ENVELOPE, 72 HORAS, GUARDAS, PREÇO, PRIORIDADE, ATIVO, PASSIVO.
-
-COLD OPEN (scene 1): start mid-action with no fade-in and no logo; the first frame must already be tense. Add a low boom + short riser under the first second, show the suspense card big in the first second, then cut hard to the next scene. TEXT CARDS: the hook text for the first 3 seconds and the short card texts below, big and bold with a pop-in. IMPORTANT: never put any text over a face; place cards in the middle of the screen over the body or background.
-
-MUSIC AND SOUND: soft jazz piano / classy lo-fi (or a trending sound added in the app), about 10-15% volume, ducked under the voice. If you can only generate music with code and it sounds cheap, leave music out and tell me (I'll add a trending sound in the app). Whoosh on transitions, a soft pop when each card appears.
-
-EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on the hook, fade out at the end.
-
-Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
-
-SCRIPT:
-Hook: "I never buy anything expensive on the same day."
-Scene 1: "My best friend begged me to buy it. Then I found out she was getting a commission."  [card: ELA GANHAVA COMISSÃO]
-Scene 2: "I never buy anything over five hundred on the same day I see it."  [card: +500 = ESPERA]
-Scene 3: "I walk out. And I give it seventy-two hours."  [card: 72 HORAS]
-Scene 4: "If after three days I still want it, and it fits the plan, I buy it. In cash."
-Scene 5: "Most of the time? I've forgotten it even existed."
-Scene 6: "Impulse is expensive, darling. Patience is free. Try it this week."  [card: EXPERIMENTA 7 DIAS]
+Hook: "My best friend begged me to buy it. Then I found out why."
+Scene 1: "My best friend begged me to buy it. Then I found out she was getting a cut."  [card: SHE WAS GETTING A CUT]
+Scene 2: "'You deserve it,' she kept saying. Every single time."  [card: 'YOU DESERVE IT']
+Scene 3: "Then I saw it in the mirror."  [card: THE MIRROR]
+Scene 4: "That day I made a rule: anything over five hundred, I wait seventy-two hours."  [card: 72 HOURS]
+Scene 5: "No friend. No saleswoman. Just me and three days."
+Scene 6: "Most of the time, I forget I ever wanted it."
+Scene 7: "Impulse is expensive, darling. Who in your life always says 'you deserve it'?"  [card: WHO SAYS IT?]
 
 --- Legenda do post ---
-Nunca compro nada caro no mesmo dia. / I never buy anything expensive on the same day.
+My best friend begged me to buy it. Then I found out why.
 
-#oldmoney #dinheiro #financaspessoais #mentalidaderica #moneytips
+#oldmoney #moneytips #wealthmindset #personalfinance #financialliteracy
 
-=== Vídeo 3 · O meu carro tem 12 anos / My car is 12 years old ===
+=== Vídeo 3 · He left me because of my car ===
 
-=== Cena 1 Cena 0 · O noivo ===
+=== Cena 1 Cena 0 · He left ===
 
 --- Prompt de imagem ---
 Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Night, rain, in front of a grand stone mansion: an elegant man in a tuxedo looks at an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch's old dark-green sedan, snaps a ring box shut, and walks away without looking back; she stands frozen in the rain.
@@ -281,103 +216,62 @@ Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallo
 --- Prompt de animação (narração por cima) ---
 Night, rain, in front of a grand stone mansion: an elegant man in a tuxedo looks at an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch's old dark-green sedan, snaps a ring box shut, and walks away without looking back; she stands frozen in the rain.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 2 Hook ===
+=== Cena 2 Twelve years ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch leans against a spotless 12-year-old dark-green classic sedan parked in front of a grand stone mansion, keys in hand, amused smile at the viewer. Medium-wide shot, golden hour.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch leans against her spotless 12-year-old dark-green sedan in front of the mansion, keys in hand, amused. Medium-wide shot.
 
---- Vídeo com fala (EN) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch leans against a spotless 12-year-old dark-green classic sedan parked in front of a grand stone mansion, keys in hand, amused smile at the viewer. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "I could buy any car I want. I've driven this one for twelve years." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+--- Prompt de vídeo com fala ---
+an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch leans against her spotless 12-year-old dark-green sedan in front of the mansion, keys in hand, amused. He/she looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "He thought a woman in a twelve-year-old car had nothing." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
---- Vídeo com fala (PT) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch leans against a spotless 12-year-old dark-green classic sedan parked in front of a grand stone mansion, keys in hand, amused smile at the viewer. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking European Portuguese: "Podia comprar o carro que quisesse. Conduzo este há doze anos." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
-=== Cena 3 Dinheiro novo ===
+=== Cena 3 On credit ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. A young man in a flashy outfit and sunglasses at a car dealership full of balloons, signing a thick stack of loan papers next to a shiny red sports car. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Flashback: the same man at a dealership full of balloons, signing a thick stack of loan papers next to a shiny red sports car, grinning.
 
 --- Prompt de animação (narração por cima) ---
-A young man in a flashy outfit and sunglasses at a car dealership full of balloons, signing a thick stack of loan papers next to a shiny red sports car. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Flashback: the same man at a dealership full of balloons, signing a thick stack of loan papers next to a shiny red sports car, grinning.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 4 O valor cai ===
+=== Cena 4 Repossessed ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. The shiny red sports car drives off the dealership lot while the price on its windshield sticker visibly drops on a digital sign behind it. Wide shot, comedic.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Night, years later: a tow truck hauls away the red sports car while the man runs after it in his socks, shouting.
 
 --- Prompt de animação (narração por cima) ---
-The shiny red sports car drives off the dealership lot while the price on its windshield sticker visibly drops on a digital sign behind it. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Night, years later: a tow truck hauls away the red sports car while the man runs after it in his socks, shouting.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 5 O meu carro ===
-
---- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch polishes the hood of her old green sedan with a soft cloth, content and proud. Medium shot.
-
---- Vídeo com fala (EN) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch polishes the hood of her old green sedan with a soft cloth, content and proud. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "My car takes me where I need to go. My money stays where it can grow." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
---- Vídeo com fala (PT) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch polishes the hood of her old green sedan with a soft cloth, content and proud. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking European Portuguese: "O meu carro leva-me onde preciso. O meu dinheiro fica onde pode crescer." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
-=== Cena 6 Pergunta ===
+=== Cena 5 Still mine ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sits in the driver's seat with the door open, raised eyebrow at the viewer. Medium close-up.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch polishes the hood of her old green sedan in front of the mansion at golden hour. Medium shot.
 
---- Vídeo com fala (EN) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sits in the driver's seat with the door open, raised eyebrow at the viewer. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "Rich isn't what you drive. It's what you keep. How old is your car? Tell me." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+--- Prompt de vídeo com fala ---
+an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch polishes the hood of her old green sedan in front of the mansion at golden hour. He/she looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "I still drive mine. And I own everything around it." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
---- Vídeo com fala (PT) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sits in the driver's seat with the door open, raised eyebrow at the viewer. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking European Portuguese: "Rico não é o que conduzes. É o que guardas. Quantos anos tem o teu carro?" Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+=== Cena 6 Question ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch in the driver's seat with the door open, raised eyebrow at the viewer. Medium close-up.
+
+--- Prompt de vídeo com fala ---
+an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch in the driver's seat with the door open, raised eyebrow at the viewer. He/she looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "Rich isn't what you drive. It's what you keep. How old is your car?" Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
 === Extras ===
 
---- Narração completa (PT) ---
-O meu noivo deixou-me quando viu o carro que eu conduzia. Achou que eu era pobre.
-Podia comprar o carro que quisesse. Conduzo este há doze anos.
-O dinheiro novo compra o carro para ser visto.
-E esse carro perde valor no momento em que sai do stand.
-O meu carro leva-me onde preciso. O meu dinheiro fica onde pode crescer.
-Rico não é o que conduzes. É o que guardas. Quantos anos tem o teu carro?
-
---- Prompt de edição (PT) ---
-You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @simone_dynasty. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
-
-FORMAT: vertical 9:16, 1080x1920, 30 fps. Crop horizontal clips to vertical, keeping faces inside the frame. Trim silences and dead frames. Remove any AI watermark. Fast pace, no shot longer than about 5 seconds without a zoom or cut.
-
-SUBTITLES (English + Português (PT), exactly what is said): big bold ALL CAPS, 2-3 words at a time, white with a thick black outline, lower-middle of the screen (about 30% from the bottom), pop-in animation. Keywords in RED (#E5202B): RICH, OLD MONEY, FIRST, ENVELOPE, 10%, 72 HOURS, CASH, VALUE, KEEP, PRICE, PRIORITY, ASSET, LIABILITY / RICO, PRIMEIRO, ENVELOPE, 72 HORAS, GUARDAS, PREÇO, PRIORIDADE, ATIVO, PASSIVO.
-
-COLD OPEN (scene 1): start mid-action with no fade-in and no logo; the first frame must already be tense. Add a low boom + short riser under the first second, show the suspense card big in the first second, then cut hard to the next scene. TEXT CARDS: the hook text for the first 3 seconds and the short card texts below, big and bold with a pop-in. IMPORTANT: never put any text over a face; place cards in the middle of the screen over the body or background.
-
-MUSIC AND SOUND: soft jazz piano / classy lo-fi (or a trending sound added in the app), about 10-15% volume, ducked under the voice. If you can only generate music with code and it sounds cheap, leave music out and tell me (I'll add a trending sound in the app). Whoosh on transitions, a soft pop when each card appears.
-
-EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on the hook, fade out at the end.
-
-Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
-
-SCRIPT:
-Hook: "Podia comprar qualquer carro. Conduzo este."
-Scene 1: "O meu noivo deixou-me quando viu o carro que eu conduzia. Achou que eu era pobre."  [card: ELE DEIXOU-ME]
-Scene 2: "Podia comprar o carro que quisesse. Conduzo este há doze anos."  [card: 12 ANOS]
-Scene 3: "O dinheiro novo compra o carro para ser visto."
-Scene 4: "E esse carro perde valor no momento em que sai do stand."  [card: VALOR ↓]
-Scene 5: "O meu carro leva-me onde preciso. O meu dinheiro fica onde pode crescer."
-Scene 6: "Rico não é o que conduzes. É o que guardas. Quantos anos tem o teu carro?"  [card: QUANTOS ANOS TEM O TEU?]
-
---- Narration (EN) ---
+--- Narração completa ---
 My fiancé left me when he saw the car I drove. He thought I was poor.
-I could buy any car I want. I've driven this one for twelve years.
-New money buys the car to be seen.
-And that car loses value the moment it leaves the lot.
-My car takes me where I need to go. My money stays where it can grow.
-Rich isn't what you drive. It's what you keep. How old is your car? Tell me.
+He thought a woman in a twelve-year-old car had nothing.
+He drove a car he couldn't afford. On credit.
+Five years later, the bank took it.
+I still drive mine. And I own everything around it.
+Rich isn't what you drive. It's what you keep. How old is your car?
 
---- Editing prompt (EN) ---
+--- Prompt de edição ---
 You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @simone_dynasty. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
 
 FORMAT: vertical 9:16, 1080x1920, 30 fps. Crop horizontal clips to vertical, keeping faces inside the frame. Trim silences and dead frames. Remove any AI watermark. Fast pace, no shot longer than about 5 seconds without a zoom or cut.
 
-SUBTITLES (English, exactly what is said): big bold ALL CAPS, 2-3 words at a time, white with a thick black outline, lower-middle of the screen (about 30% from the bottom), pop-in animation. Keywords in RED (#E5202B): RICH, OLD MONEY, FIRST, ENVELOPE, 10%, 72 HOURS, CASH, VALUE, KEEP, PRICE, PRIORITY, ASSET, LIABILITY / RICO, PRIMEIRO, ENVELOPE, 72 HORAS, GUARDAS, PREÇO, PRIORIDADE, ATIVO, PASSIVO.
+SUBTITLES (English, exactly what is said): big bold ALL CAPS, 2-3 words at a time, white with a thick black outline, lower-middle of the screen (about 30% from the bottom), pop-in animation. Keywords in RED (#E5202B): BROTHER, CAUGHT, NO MONEY, 10%, FIRST, ENVELOPE, CUT, 72 HOURS, CREDIT, REPOSSESSED, KEEP, BETRAYED, SECRETS, PRICE, FORGED, ASSET, LIABILITY.
 
 COLD OPEN (scene 1): start mid-action with no fade-in and no logo; the first frame must already be tense. Add a low boom + short riser under the first second, show the suspense card big in the first second, then cut hard to the next scene. TEXT CARDS: the hook text for the first 3 seconds and the short card texts below, big and bold with a pop-in. IMPORTANT: never put any text over a face; place cards in the middle of the screen over the body or background.
 
@@ -388,100 +282,94 @@ EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on th
 Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
 
 SCRIPT:
-Hook: "I could buy any car. I drive this one."
-Scene 1: "My fiancé left me when he saw the car I drove. He thought I was poor."  [card: ELE DEIXOU-ME]
-Scene 2: "I could buy any car I want. I've driven this one for twelve years."  [card: 12 ANOS]
-Scene 3: "New money buys the car to be seen."
-Scene 4: "And that car loses value the moment it leaves the lot."  [card: VALOR ↓]
-Scene 5: "My car takes me where I need to go. My money stays where it can grow."
-Scene 6: "Rich isn't what you drive. It's what you keep. How old is your car? Tell me."  [card: QUANTOS ANOS TEM O TEU?]
+Hook: "My fiancé left me when he saw the car I drove."
+Scene 1: "My fiancé left me when he saw the car I drove. He thought I was poor."  [card: HE LEFT ME]
+Scene 2: "He thought a woman in a twelve-year-old car had nothing."  [card: 12-YEAR-OLD CAR]
+Scene 3: "He drove a car he couldn't afford. On credit."  [card: ON CREDIT]
+Scene 4: "Five years later, the bank took it."  [card: REPOSSESSED]
+Scene 5: "I still drive mine. And I own everything around it."
+Scene 6: "Rich isn't what you drive. It's what you keep. How old is your car?"  [card: HOW OLD IS YOURS?]
 
 --- Legenda do post ---
-Podia comprar qualquer carro. Conduzo este. / I could buy any car. I drive this one.
+My fiancé left me when he saw the car I drove.
 
-#oldmoney #dinheiro #financaspessoais #mentalidaderica #moneytips
+#oldmoney #moneytips #wealthmindset #personalfinance #financialliteracy
 
-=== Vídeo 4 · 3 coisas que o dinheiro antigo nunca diz / 3 things old money never says ===
+=== Vídeo 4 · She sold my secret to the press ===
 
-=== Cena 1 Cena 0 · Vendida aos jornais ===
+=== Cena 1 Cena 0 · Betrayed ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Garden tea party: a smiling friend secretly records an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch under the table with her phone; cut to the next morning, a newspaper with her photo on the front page thrown onto her breakfast table (no readable text). her teacup stops mid-air.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Garden tea party: a smiling friend secretly records an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch under the table with her phone; cut to the next morning, a newspaper with her photo on the front page thrown onto her breakfast table (no readable text). Her teacup stops mid-air.
 
 --- Prompt de animação (narração por cima) ---
 Garden tea party: a smiling friend secretly records an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch under the table with her phone; cut to the next morning, a newspaper with her photo on the front page thrown onto her breakfast table (no readable text). Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 2 Hook ===
+=== Cena 2 One sentence ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch at an elegant garden tea party with white roses and a silver tea set, holding up three fingers, mischievous smile. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch at her breakfast table holding the newspaper, jaw tight, looking at the viewer. Medium close-up.
 
---- Vídeo com fala (EN) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch at an elegant garden tea party with white roses and a silver tea set, holding up three fingers, mischievous smile. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "Three things old money never says out loud." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+--- Prompt de vídeo com fala ---
+an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch at her breakfast table holding the newspaper, jaw tight, looking at the viewer. He/she looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "All it took was one sentence I said over tea." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
---- Vídeo com fala (PT) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch at an elegant garden tea party with white roses and a silver tea set, holding up three fingers, mischievous smile. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking European Portuguese: "Três coisas que o dinheiro antigo nunca diz em voz alta." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
-=== Cena 3 1. O preço ===
+=== Cena 3 How much ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sits with a friend who is proudly showing off a shopping bag; she smiles politely and sips her tea. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Flashback at the tea party: an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch leans toward her friend and says something quietly, while the friend's phone records under the tablecloth.
 
---- Vídeo com fala (EN) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sits with a friend who is proudly showing off a shopping bag; she smiles politely and sips her tea. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "One: the price. We never say what something cost." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+--- Prompt de animação (narração por cima) ---
+Flashback at the tea party: an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch leans toward her friend and says something quietly, while the friend's phone records under the tablecloth.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
---- Vídeo com fala (PT) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sits with a friend who is proudly showing off a shopping bag; she smiles politely and sips her tea. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking European Portuguese: "Um: o preço. Nunca dizemos quanto custou." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
-=== Cena 4 2. Não posso ===
+=== Cena 4 Cameras ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch gently hands back an elegant invitation card to a friend with a calm, kind smile. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Night: photographers crowd outside the iron gates of the mansion, camera flashes bursting.
 
---- Vídeo com fala (EN) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch gently hands back an elegant invitation card to a friend with a calm, kind smile. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "Two: 'I can't afford it.' We say: 'It's not a priority.'" Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+--- Prompt de animação (narração por cima) ---
+Night: photographers crowd outside the iron gates of the mansion, camera flashes bursting.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
---- Vídeo com fala (PT) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch gently hands back an elegant invitation card to a friend with a calm, kind smile. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking European Portuguese: "Dois: 'não tenho dinheiro'. Dizemos: 'não é prioridade'." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
-=== Cena 5 3. Quanto temos ===
+=== Cena 5 Three things ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch at her desk closes a leather portfolio and places her hand on top of it, finger to her lips. Medium close-up.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch back in her library, holding up three fingers. Medium shot.
 
---- Vídeo com fala (EN) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch at her desk closes a leather portfolio and places her hand on top of it, finger to her lips. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "Three: how much we have. Wealth whispers." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+--- Prompt de vídeo com fala ---
+an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch back in her library, holding up three fingers. He/she looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "That's why old money never says three things out loud." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
---- Vídeo com fala (PT) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch at her desk closes a leather portfolio and places her hand on top of it, finger to her lips. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking European Portuguese: "Três: quanto temos. A riqueza sussurra." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
-=== Cena 6 Lição ===
+=== Cena 6 The list ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch raises her teacup like a toast, warm confident smile. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch counting on her fingers, calm and precise. Medium close-up.
 
---- Vídeo com fala (EN) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch raises her teacup like a toast, warm confident smile. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "Loud money leaves fast. Quiet money stays. Which one is yours?" Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+--- Prompt de vídeo com fala ---
+an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch counting on her fingers, calm and precise. He/she looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "The price. 'I can't afford it.' And how much we have." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
---- Vídeo com fala (PT) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch raises her teacup like a toast, warm confident smile. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking European Portuguese: "Dinheiro barulhento vai-se depressa. Dinheiro discreto fica. Qual é o teu?" Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+=== Cena 7 Lesson ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch takes a slow sip of tea, eyes on the viewer. Medium close-up.
+
+--- Prompt de vídeo com fala ---
+an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch takes a slow sip of tea, eyes on the viewer. He/she looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "Wealth whispers. Who knows too much about yours?" Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
 === Extras ===
 
---- Narração completa (PT) ---
-Ela sorria à minha mesa. Depois vendeu os meus segredos aos jornais.
-Três coisas que o dinheiro antigo nunca diz em voz alta.
-Um: o preço. Nunca dizemos quanto custou.
-Dois: 'não tenho dinheiro'. Dizemos: 'não é prioridade'.
-Três: quanto temos. A riqueza sussurra.
-Dinheiro barulhento vai-se depressa. Dinheiro discreto fica. Qual é o teu?
+--- Narração completa ---
+She smiled at my table for twenty years. Then she sold my secrets to the press.
+All it took was one sentence I said over tea.
+I told her how much our family had.
+By morning, there were cameras at my gate.
+That's why old money never says three things out loud.
+The price. 'I can't afford it.' And how much we have.
+Wealth whispers. Who knows too much about yours?
 
---- Prompt de edição (PT) ---
+--- Prompt de edição ---
 You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @simone_dynasty. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
 
 FORMAT: vertical 9:16, 1080x1920, 30 fps. Crop horizontal clips to vertical, keeping faces inside the frame. Trim silences and dead frames. Remove any AI watermark. Fast pace, no shot longer than about 5 seconds without a zoom or cut.
 
-SUBTITLES (English + Português (PT), exactly what is said): big bold ALL CAPS, 2-3 words at a time, white with a thick black outline, lower-middle of the screen (about 30% from the bottom), pop-in animation. Keywords in RED (#E5202B): RICH, OLD MONEY, FIRST, ENVELOPE, 10%, 72 HOURS, CASH, VALUE, KEEP, PRICE, PRIORITY, ASSET, LIABILITY / RICO, PRIMEIRO, ENVELOPE, 72 HORAS, GUARDAS, PREÇO, PRIORIDADE, ATIVO, PASSIVO.
+SUBTITLES (English, exactly what is said): big bold ALL CAPS, 2-3 words at a time, white with a thick black outline, lower-middle of the screen (about 30% from the bottom), pop-in animation. Keywords in RED (#E5202B): BROTHER, CAUGHT, NO MONEY, 10%, FIRST, ENVELOPE, CUT, 72 HOURS, CREDIT, REPOSSESSED, KEEP, BETRAYED, SECRETS, PRICE, FORGED, ASSET, LIABILITY.
 
 COLD OPEN (scene 1): start mid-action with no fade-in and no logo; the first frame must already be tense. Add a low boom + short riser under the first second, show the suspense card big in the first second, then cut hard to the next scene. TEXT CARDS: the hook text for the first 3 seconds and the short card texts below, big and bold with a pop-in. IMPORTANT: never put any text over a face; place cards in the middle of the screen over the body or background.
 
@@ -492,54 +380,23 @@ EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on th
 Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
 
 SCRIPT:
-Hook: "3 coisas que o dinheiro antigo nunca diz."
-Scene 1: "Ela sorria à minha mesa. Depois vendeu os meus segredos aos jornais."  [card: TRAIÇÃO]
-Scene 2: "Três coisas que o dinheiro antigo nunca diz em voz alta."  [card: 3 COISAS]
-Scene 3: "Um: o preço. Nunca dizemos quanto custou."  [card: 1. O PREÇO]
-Scene 4: "Dois: 'não tenho dinheiro'. Dizemos: 'não é prioridade'."  [card: 2. NÃO É PRIORIDADE]
-Scene 5: "Três: quanto temos. A riqueza sussurra."  [card: 3. A RIQUEZA SUSSURRA]
-Scene 6: "Dinheiro barulhento vai-se depressa. Dinheiro discreto fica. Qual é o teu?"
-
---- Narration (EN) ---
-She smiled at my table. Then she sold my secrets to the press.
-Three things old money never says out loud.
-One: the price. We never say what something cost.
-Two: 'I can't afford it.' We say: 'It's not a priority.'
-Three: how much we have. Wealth whispers.
-Loud money leaves fast. Quiet money stays. Which one is yours?
-
---- Editing prompt (EN) ---
-You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @simone_dynasty. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
-
-FORMAT: vertical 9:16, 1080x1920, 30 fps. Crop horizontal clips to vertical, keeping faces inside the frame. Trim silences and dead frames. Remove any AI watermark. Fast pace, no shot longer than about 5 seconds without a zoom or cut.
-
-SUBTITLES (English, exactly what is said): big bold ALL CAPS, 2-3 words at a time, white with a thick black outline, lower-middle of the screen (about 30% from the bottom), pop-in animation. Keywords in RED (#E5202B): RICH, OLD MONEY, FIRST, ENVELOPE, 10%, 72 HOURS, CASH, VALUE, KEEP, PRICE, PRIORITY, ASSET, LIABILITY / RICO, PRIMEIRO, ENVELOPE, 72 HORAS, GUARDAS, PREÇO, PRIORIDADE, ATIVO, PASSIVO.
-
-COLD OPEN (scene 1): start mid-action with no fade-in and no logo; the first frame must already be tense. Add a low boom + short riser under the first second, show the suspense card big in the first second, then cut hard to the next scene. TEXT CARDS: the hook text for the first 3 seconds and the short card texts below, big and bold with a pop-in. IMPORTANT: never put any text over a face; place cards in the middle of the screen over the body or background.
-
-MUSIC AND SOUND: soft jazz piano / classy lo-fi (or a trending sound added in the app), about 10-15% volume, ducked under the voice. If you can only generate music with code and it sounds cheap, leave music out and tell me (I'll add a trending sound in the app). Whoosh on transitions, a soft pop when each card appears.
-
-EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on the hook, fade out at the end.
-
-Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
-
-SCRIPT:
-Hook: "3 things old money never says out loud."
-Scene 1: "She smiled at my table. Then she sold my secrets to the press."  [card: TRAIÇÃO]
-Scene 2: "Three things old money never says out loud."  [card: 3 COISAS]
-Scene 3: "One: the price. We never say what something cost."  [card: 1. O PREÇO]
-Scene 4: "Two: 'I can't afford it.' We say: 'It's not a priority.'"  [card: 2. NÃO É PRIORIDADE]
-Scene 5: "Three: how much we have. Wealth whispers."  [card: 3. A RIQUEZA SUSSURRA]
-Scene 6: "Loud money leaves fast. Quiet money stays. Which one is yours?"
+Hook: "She smiled at my table. Then she sold my secrets."
+Scene 1: "She smiled at my table for twenty years. Then she sold my secrets to the press."  [card: BETRAYED]
+Scene 2: "All it took was one sentence I said over tea."  [card: ONE SENTENCE]
+Scene 3: "I told her how much our family had."  [card: HOW MUCH WE HAD]
+Scene 4: "By morning, there were cameras at my gate."  [card: CAMERAS AT MY GATE]
+Scene 5: "That's why old money never says three things out loud."  [card: 3 THINGS]
+Scene 6: "The price. 'I can't afford it.' And how much we have."  [card: PRICE · CAN'T · HOW MUCH]
+Scene 7: "Wealth whispers. Who knows too much about yours?"  [card: WEALTH WHISPERS]
 
 --- Legenda do post ---
-3 coisas que o dinheiro antigo nunca diz. / 3 things old money never says out loud.
+She smiled at my table. Then she sold my secrets.
 
-#oldmoney #dinheiro #financaspessoais #mentalidaderica #moneytips
+#oldmoney #moneytips #wealthmindset #personalfinance #financialliteracy
 
-=== Vídeo 5 · A pergunta do meu pai / My father's one question ===
+=== Vídeo 5 · My uncle forged my father's signature ===
 
-=== Cena 1 Cena 0 · Assinatura falsa ===
+=== Cena 1 Cena 0 · Forged ===
 
 --- Prompt de imagem ---
 Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Night, dark study lit by one desk lamp: a man's hand carefully copies a signature onto a bank document with a gold fountain pen; behind him, a framed photo of her father; the door creaks open and light falls on his face.
@@ -547,103 +404,71 @@ Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallo
 --- Prompt de animação (narração por cima) ---
 Night, dark study lit by one desk lamp: a man's hand carefully copies a signature onto a bank document with a gold fountain pen; behind him, a framed photo of her father; the door creaks open and light falls on his face.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 2 Hook ===
+=== Cena 2 Caught ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch in her library holding a silver-framed photo of her father (an elegant Black man in a 1980s three-piece suit), smiling with nostalgia, then looking at the viewer. Medium shot.
-
---- Vídeo com fala (EN) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch in her library holding a silver-framed photo of her father (an elegant Black man in a 1980s three-piece suit), smiling with nostalgia, then looking at the viewer. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "Before every purchase, my father asked one question." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
---- Vídeo com fala (PT) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch in her library holding a silver-framed photo of her father (an elegant Black man in a 1980s three-piece suit), smiling with nostalgia, then looking at the viewer. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking European Portuguese: "Antes de cada compra, o meu pai fazia uma pergunta." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
-=== Cena 3 O pai ===
-
---- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. 1980s flashback: the elegant father at a mahogany desk with an open ledger, pointing at it while her 20-year-old self listens closely. Medium shot, warm light.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. The father bursts into the study, papers fly off the desk, the two brothers face each other in the lamplight.
 
 --- Prompt de animação (narração por cima) ---
-1980s flashback: the elegant father at a mahogany desk with an open ledger, pointing at it while her 20-year-old self listens closely. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+The father bursts into the study, papers fly off the desk, the two brothers face each other in the lamplight.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 4 Exemplo ===
+=== Cena 3 One question ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Split composition: left, a charming small apartment building with a happy tenant handing over a rent envelope; right, a dusty jet ski on a trailer in a garage. Medium-wide shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Later: the father sits alone at the desk, head in his hands, an open ledger in front of him.
 
 --- Prompt de animação (narração por cima) ---
-Split composition: left, a charming small apartment building with a happy tenant handing over a rent envelope; right, a dusty jet ski on a trailer in a garage. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+Later: the father sits alone at the desk, head in his hands, an open ledger in front of him.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
-=== Cena 5 Ativo vs passivo ===
-
---- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sitting in her wingback chair, explaining with one finger raised. Medium close-up.
-
---- Vídeo com fala (EN) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sitting in her wingback chair, explaining with one finger raised. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "That's the difference between an asset and a liability." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
---- Vídeo com fala (PT) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch sitting in her wingback chair, explaining with one finger raised. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking European Portuguese: "É essa a diferença entre um ativo e um passivo." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
-
-=== Cena 6 Ação ===
+=== Cena 4 In or out ===
 
 --- Prompt de imagem ---
-Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch puts the photo back on the shelf and smiles at the viewer. Medium shot.
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. 1980s flashback: the elegant father at a mahogany desk with the open ledger, pointing at it while his 20-year-old daughter with dark curls listens closely.
 
---- Vídeo com fala (EN) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch puts the photo back on the shelf and smiles at the viewer. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "Ask his question before your next purchase. Follow for more of our family rules." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+--- Prompt de animação (narração por cima) ---
+1980s flashback: the elegant father at a mahogany desk with the open ledger, pointing at it while his 20-year-old daughter with dark curls listens closely.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
 
---- Vídeo com fala (PT) ---
-an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch puts the photo back on the shelf and smiles at the viewer. She looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking European Portuguese: "Faz a pergunta dele antes da próxima compra. Segue para mais regras da nossa família." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+=== Cena 5 Cars, boats, parties ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch in her library holding a silver-framed photo of her father, serious. Medium shot.
+
+--- Prompt de vídeo com fala ---
+an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch in her library holding a silver-framed photo of her father, serious. He/she looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "My uncle had bought everything that takes money out. Cars. Boats. Parties." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
+
+=== Cena 6 Asset vs liability ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. Split composition: left, a charming small apartment building with a happy tenant handing over a rent envelope; right, a dusty jet ski on a trailer in a garage.
+
+--- Prompt de animação (narração por cima) ---
+Split composition: left, a charming small apartment building with a happy tenant handing over a rent envelope; right, a dusty jet ski on a trailer in a garage.. Photorealistic, natural motion, subtle handheld cinematic camera move, real-world physics. Keep the same faces and outfits as the reference images, no morphing, no text.
+
+=== Cena 7 Next secret ===
+
+--- Prompt de imagem ---
+Photorealistic cinematic film still, shot on ARRI Alexa with a 35mm lens, shallow depth of field, natural skin texture with visible pores and fine lines, realistic individual hair strands, believable fabric texture, natural soft light with gentle contrast, subtle film grain, colour graded like a high-end commercial, real location, candid natural moment, vertical 9:16, no text, no watermark. Warm old-money interiors: walnut wood panelling, brass lamps, fireplace glow, cream and emerald tones. an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch puts the photo back on the shelf and turns to the viewer with a knowing smile. Medium shot.
+
+--- Prompt de vídeo com fala ---
+an elegant Black woman in her late 50s with warm deep-brown skin, shoulder-length soft dark curls with silver at the temples, a knowing warm smile, a three-strand pearl necklace, small gold stud earrings, an ivory silk blouse, cream tailored trousers and a slim gold watch puts the photo back on the shelf and turns to the viewer with a knowing smile. He/she looks at the camera and says in a calm, warm, slightly amused, refined mature female voice, speaking English: "Ask my father's question before your next purchase. Follow for the next family secret." Photorealistic, natural human motion and micro-expressions, realistic lip-sync, subtle handheld cinematic camera. Keep exactly the same face, hair and outfit as the reference image. No music, no subtitles.
 
 === Extras ===
 
---- Narração completa (PT) ---
-O meu tio falsificou a assinatura do meu pai para esvaziar a conta da família.
-Antes de cada compra, o meu pai fazia uma pergunta.
-'Isto põe dinheiro no meu bolso… ou tira?'
-Um apartamento arrendado põe dinheiro. Uma mota de água que usas duas vezes por ano tira.
-É essa a diferença entre um ativo e um passivo.
-Faz a pergunta dele antes da próxima compra. Segue para mais regras da nossa família.
-
---- Prompt de edição (PT) ---
-You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @simone_dynasty. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
-
-FORMAT: vertical 9:16, 1080x1920, 30 fps. Crop horizontal clips to vertical, keeping faces inside the frame. Trim silences and dead frames. Remove any AI watermark. Fast pace, no shot longer than about 5 seconds without a zoom or cut.
-
-SUBTITLES (English + Português (PT), exactly what is said): big bold ALL CAPS, 2-3 words at a time, white with a thick black outline, lower-middle of the screen (about 30% from the bottom), pop-in animation. Keywords in RED (#E5202B): RICH, OLD MONEY, FIRST, ENVELOPE, 10%, 72 HOURS, CASH, VALUE, KEEP, PRICE, PRIORITY, ASSET, LIABILITY / RICO, PRIMEIRO, ENVELOPE, 72 HORAS, GUARDAS, PREÇO, PRIORIDADE, ATIVO, PASSIVO.
-
-COLD OPEN (scene 1): start mid-action with no fade-in and no logo; the first frame must already be tense. Add a low boom + short riser under the first second, show the suspense card big in the first second, then cut hard to the next scene. TEXT CARDS: the hook text for the first 3 seconds and the short card texts below, big and bold with a pop-in. IMPORTANT: never put any text over a face; place cards in the middle of the screen over the body or background.
-
-MUSIC AND SOUND: soft jazz piano / classy lo-fi (or a trending sound added in the app), about 10-15% volume, ducked under the voice. If you can only generate music with code and it sounds cheap, leave music out and tell me (I'll add a trending sound in the app). Whoosh on transitions, a soft pop when each card appears.
-
-EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on the hook, fade out at the end.
-
-Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
-
-SCRIPT:
-Hook: "Antes de cada compra, o meu pai fazia uma pergunta."
-Scene 1: "O meu tio falsificou a assinatura do meu pai para esvaziar a conta da família."  [card: ASSINATURA FALSA]
-Scene 2: "Antes de cada compra, o meu pai fazia uma pergunta."
-Scene 3: "'Isto põe dinheiro no meu bolso… ou tira?'"  [card: PÕE OU TIRA?]
-Scene 4: "Um apartamento arrendado põe dinheiro. Uma mota de água que usas duas vezes por ano tira."
-Scene 5: "É essa a diferença entre um ativo e um passivo."  [card: ATIVO vs PASSIVO]
-Scene 6: "Faz a pergunta dele antes da próxima compra. Segue para mais regras da nossa família."  [card: SEGUE ✨]
-
---- Narration (EN) ---
+--- Narração completa ---
 My uncle forged my father's signature to empty the family account.
-Before every purchase, my father asked one question.
-'Does this put money in my pocket… or take it out?'
-A flat you rent out puts money in. A jet ski you use twice a year takes it out.
-That's the difference between an asset and a liability.
-Ask his question before your next purchase. Follow for more of our family rules.
+My father caught him that night.
+He didn't call the police. He asked his brother one question.
+'Does this put money in your pocket… or take it out?'
+My uncle had bought everything that takes money out. Cars. Boats. Parties.
+A flat you rent out puts money in. A jet ski takes it out.
+Ask my father's question before your next purchase. Follow for the next family secret.
 
---- Editing prompt (EN) ---
+--- Prompt de edição ---
 You are my video editor. I am uploading the clips for an animated Instagram/TikTok Reel for my page @simone_dynasty. Use code (Python / ffmpeg) to edit them into ONE finished MP4 I can download. If clips are missing, edit what I uploaded and tell me which scenes are missing.
 
 FORMAT: vertical 9:16, 1080x1920, 30 fps. Crop horizontal clips to vertical, keeping faces inside the frame. Trim silences and dead frames. Remove any AI watermark. Fast pace, no shot longer than about 5 seconds without a zoom or cut.
 
-SUBTITLES (English, exactly what is said): big bold ALL CAPS, 2-3 words at a time, white with a thick black outline, lower-middle of the screen (about 30% from the bottom), pop-in animation. Keywords in RED (#E5202B): RICH, OLD MONEY, FIRST, ENVELOPE, 10%, 72 HOURS, CASH, VALUE, KEEP, PRICE, PRIORITY, ASSET, LIABILITY / RICO, PRIMEIRO, ENVELOPE, 72 HORAS, GUARDAS, PREÇO, PRIORIDADE, ATIVO, PASSIVO.
+SUBTITLES (English, exactly what is said): big bold ALL CAPS, 2-3 words at a time, white with a thick black outline, lower-middle of the screen (about 30% from the bottom), pop-in animation. Keywords in RED (#E5202B): BROTHER, CAUGHT, NO MONEY, 10%, FIRST, ENVELOPE, CUT, 72 HOURS, CREDIT, REPOSSESSED, KEEP, BETRAYED, SECRETS, PRICE, FORGED, ASSET, LIABILITY.
 
 COLD OPEN (scene 1): start mid-action with no fade-in and no logo; the first frame must already be tense. Add a low boom + short riser under the first second, show the suspense card big in the first second, then cut hard to the next scene. TEXT CARDS: the hook text for the first 3 seconds and the short card texts below, big and bold with a pop-in. IMPORTANT: never put any text over a face; place cards in the middle of the screen over the body or background.
 
@@ -654,15 +479,16 @@ EFFECTS: slow zoom-in on every shot, 0.3s slide transitions, a quick flash on th
 Before rendering, list the clips and what goes on each. After rendering, show me 4-6 still frames, then give me the download link.
 
 SCRIPT:
-Hook: "Before every purchase, my father asked one question."
-Scene 1: "My uncle forged my father's signature to empty the family account."  [card: ASSINATURA FALSA]
-Scene 2: "Before every purchase, my father asked one question."
-Scene 3: "'Does this put money in my pocket… or take it out?'"  [card: PÕE OU TIRA?]
-Scene 4: "A flat you rent out puts money in. A jet ski you use twice a year takes it out."
-Scene 5: "That's the difference between an asset and a liability."  [card: ATIVO vs PASSIVO]
-Scene 6: "Ask his question before your next purchase. Follow for more of our family rules."  [card: SEGUE ✨]
+Hook: "My uncle forged my father's signature."
+Scene 1: "My uncle forged my father's signature to empty the family account."  [card: FORGED]
+Scene 2: "My father caught him that night."  [card: CAUGHT]
+Scene 3: "He didn't call the police. He asked his brother one question."  [card: ONE QUESTION]
+Scene 4: "'Does this put money in your pocket… or take it out?'"  [card: IN OR OUT?]
+Scene 5: "My uncle had bought everything that takes money out. Cars. Boats. Parties."  [card: CARS. BOATS. PARTIES.]
+Scene 6: "A flat you rent out puts money in. A jet ski takes it out."  [card: ASSET vs LIABILITY]
+Scene 7: "Ask my father's question before your next purchase. Follow for the next family secret."  [card: NEXT SECRET]
 
 --- Legenda do post ---
-Antes de cada compra, o meu pai fazia uma pergunta. / Before every purchase, my father asked one question.
+My uncle forged my father's signature.
 
-#oldmoney #dinheiro #financaspessoais #mentalidaderica #moneytips
+#oldmoney #moneytips #wealthmindset #personalfinance #financialliteracy
