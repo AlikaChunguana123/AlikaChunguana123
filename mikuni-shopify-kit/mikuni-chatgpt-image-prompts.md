@@ -31,23 +31,61 @@ Reply "OK" and wait for my first request.
 
 Each prompt makes a **character sheet**: front, side and back views plus 3 faces. Save it and upload it every time you need that character again.
 
-**Base prompt (copy, then add one character line below):**
+Each box below is one complete prompt. Copy the whole box and paste it into ChatGPT.
+
+**Noah**
 
 ```
-Create a Mikuni anime character sheet on a plain cream background: full body front view, side view and back view, plus three face close-ups (happy, thinking, praying). Same outfit and colours in every view. Character: [paste character line]
+Create a Mikuni anime character sheet on a plain cream background: full body front view, side view and back view, plus three face close-ups (happy, thinking, praying). Same outfit and colours in every view. Character: Noah, kind older man, long white beard, brown wool robe with olive sash, holding a wooden hammer, a dove on his shoulder.
 ```
 
-| Character | Character line to paste |
-| --- | --- |
-| Noah | Noah, kind older man, long white beard, brown wool robe with olive sash, holding a wooden hammer, a dove on his shoulder |
-| Moses | Moses, strong man around 40, dark curly hair and short beard, cream robe with blue stripe, wooden shepherd staff |
-| Little David | David, shepherd boy about 10, curly dark hair, short tan tunic, sling at his belt, small harp on his back, a lamb beside him |
-| Queen Esther | Esther, young queen, long dark hair, modest deep-blue royal gown with gold trim, simple gold crown, brave gentle smile |
-| Jesus | Jesus, peaceful man about 30, Middle Eastern features, shoulder-length dark brown hair and short beard, cream tunic with a terracotta sash, open welcoming arms, very kind eyes — respectful and reverent |
-| Mary | Mary, young mother, soft blue head covering over dark hair, cream robe, holding a small oil lamp, calm smile |
-| Daniel | Daniel, young man about 20, short dark hair, gold and burgundy Babylonian robe, calm brave face, a friendly lion cub beside him |
-| Ruth | Ruth, young woman, olive head scarf, earth-tone dress, carrying a bundle of golden wheat |
-| Mikuni kids (mascots) | Two modern children aged 7 and 9, a girl with braids and a boy with glasses, pyjamas, sitting on a sofa holding a glowing oil lamp toy, watching a Bible cartoon |
+**Moses**
+
+```
+Create a Mikuni anime character sheet on a plain cream background: full body front view, side view and back view, plus three face close-ups (happy, thinking, praying). Same outfit and colours in every view. Character: Moses, strong man around 40, dark curly hair and short beard, cream robe with blue stripe, wooden shepherd staff.
+```
+
+**Little David**
+
+```
+Create a Mikuni anime character sheet on a plain cream background: full body front view, side view and back view, plus three face close-ups (happy, thinking, praying). Same outfit and colours in every view. Character: David, shepherd boy about 10, curly dark hair, short tan tunic, sling at his belt, small harp on his back, a lamb beside him.
+```
+
+**Queen Esther**
+
+```
+Create a Mikuni anime character sheet on a plain cream background: full body front view, side view and back view, plus three face close-ups (happy, thinking, praying). Same outfit and colours in every view. Character: Esther, young queen, long dark hair, modest deep-blue royal gown with gold trim, simple gold crown, brave gentle smile.
+```
+
+**Jesus**
+
+```
+Create a Mikuni anime character sheet on a plain cream background: full body front view, side view and back view, plus three face close-ups (happy, thinking, praying). Same outfit and colours in every view. Character: Jesus, peaceful man about 30, Middle Eastern features, shoulder-length dark brown hair and short beard, cream tunic with a terracotta sash, open welcoming arms, very kind eyes. Respectful and reverent.
+```
+
+**Mary**
+
+```
+Create a Mikuni anime character sheet on a plain cream background: full body front view, side view and back view, plus three face close-ups (happy, thinking, praying). Same outfit and colours in every view. Character: Mary, young mother, soft blue head covering over dark hair, cream robe, holding a small oil lamp, calm smile.
+```
+
+**Daniel**
+
+```
+Create a Mikuni anime character sheet on a plain cream background: full body front view, side view and back view, plus three face close-ups (happy, thinking, praying). Same outfit and colours in every view. Character: Daniel, young man about 20, short dark hair, gold and burgundy Babylonian robe, calm brave face, a friendly lion cub beside him.
+```
+
+**Ruth**
+
+```
+Create a Mikuni anime character sheet on a plain cream background: full body front view, side view and back view, plus three face close-ups (happy, thinking, praying). Same outfit and colours in every view. Character: Ruth, young woman, olive head scarf, earth-tone dress, carrying a bundle of golden wheat.
+```
+
+**Mikuni kids (mascots)**
+
+```
+Create a Mikuni anime character sheet on a plain cream background: full body front view, side view and back view, plus three face close-ups (happy, thinking, praying). Same outfit and colours in every view. Character: Two modern children aged 7 and 9, a girl with braids and a boy with glasses, pyjamas, sitting on a sofa holding a glowing oil lamp toy, watching a Bible cartoon.
+```
 
 Tip: give each character a name in the chat ("This is Mikuni Noah"). Then say "use Mikuni Noah" in later prompts.
 
